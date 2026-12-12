@@ -1,0 +1,43 @@
+# Raw ULB Credit Card Fraud dataset (~144 MB, exceeds GitHub 100 MB file limit)
+# Download from Kaggle (mlg-ulb/creditcardfraud) or let scripts auto-fetch OpenML 42175
+data/creditcard.csv
+data/*.csv
+
+# Keep result CSVs and the common split tracked
+!results/*.csv
+!results/**/*.csv
+!data/split_indices.npz
+
+# Python build & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Temporary runtime outputs
+*.log
+*.tmp
+angle_separation.png

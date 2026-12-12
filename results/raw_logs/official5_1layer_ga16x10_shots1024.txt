@@ -1,0 +1,648 @@
+PennyLane 0.45.1 | PyTorch 2.14.1+cu126 | Device: cuda
+GA configuration: population=16, generations=10, elites=3
+GA candidate evaluations per seed: 160 (baseline: 96; change: 66.7%)
+Estimated GA circuit expressions per seed: 1,120,000 (baseline: 672,000; change: 66.7%)
+GA elite count changes parent pool only; it does not change the number of candidate evaluations or quantum shots.
+
+One-level light-cone circuit experiment
+REUPLOAD_LAYERS: 1
+Seeds: [0, 1, 2, 3, 4]
+Noise levels: [0.005, 0.01, 0.05, 0.1, 0.5]
+One-level light-cone noise locations: 10
+
+================================================================================
+SEED 0
+================================================================================
+Estimated noisy shots for seed 0: 583,290,880
+
+--- GA initialization (one-level light-cone VQC) ---
+GA generation  1 | fitness: 0.791846 | train AUPRC: 0.927394 | validation AUPRC: 0.785132 | BCE: 0.644171
+GA generation  2 | fitness: 0.794736 | train AUPRC: 0.931451 | validation AUPRC: 0.787660 | BCE: 0.648198
+GA generation  3 | fitness: 0.796652 | train AUPRC: 0.911110 | validation AUPRC: 0.823279 | BCE: 0.705430
+GA generation  4 | fitness: 0.796652 | train AUPRC: 0.911110 | validation AUPRC: 0.823279 | BCE: 0.705430
+GA generation  5 | fitness: 0.796652 | train AUPRC: 0.911110 | validation AUPRC: 0.823279 | BCE: 0.705430
+GA generation  6 | fitness: 0.796652 | train AUPRC: 0.911110 | validation AUPRC: 0.823279 | BCE: 0.705430
+GA generation  7 | fitness: 0.796652 | train AUPRC: 0.911110 | validation AUPRC: 0.823279 | BCE: 0.705430
+GA generation  8 | fitness: 0.796652 | train AUPRC: 0.911110 | validation AUPRC: 0.823279 | BCE: 0.705430
+GA generation  9 | fitness: 0.796652 | train AUPRC: 0.911110 | validation AUPRC: 0.823279 | BCE: 0.705430
+GA generation 10 | fitness: 0.796652 | train AUPRC: 0.911110 | validation AUPRC: 0.823279 | BCE: 0.705430
+GA initialization completed; Adam fine-tuning will start next.
+
+--- Adam fine-tuning (30 epochs maximum) ---
+epoch  1   train loss 0.5927   validation AUPRC 0.6546
+epoch  2   train loss 0.5086   validation AUPRC 0.6797
+epoch  3   train loss 0.4679   validation AUPRC 0.6859
+epoch  4   train loss 0.4565   validation AUPRC 0.6809
+epoch  5   train loss 0.4441   validation AUPRC 0.6862
+epoch  6   train loss 0.4353   validation AUPRC 0.6872
+epoch  7   train loss 0.4260   validation AUPRC 0.6683
+epoch  8   train loss 0.4182   validation AUPRC 0.6595
+epoch  9   train loss 0.4095   validation AUPRC 0.6363
+epoch 10   train loss 0.4053   validation AUPRC 0.6354
+epoch 11   train loss 0.4096   validation AUPRC 0.6418
+epoch 12   train loss 0.4181   validation AUPRC 0.6364
+epoch 13   train loss 0.4150   validation AUPRC 0.6345
+epoch 14   train loss 0.4171   validation AUPRC 0.6315
+epoch 15   train loss 0.3966   validation AUPRC 0.6348
+epoch 16   train loss 0.3975   validation AUPRC 0.6507
+epoch 17   train loss 0.4006   validation AUPRC 0.6319
+epoch 18   train loss 0.3953   validation AUPRC 0.6334
+epoch 19   train loss 0.4019   validation AUPRC 0.6321
+epoch 20   train loss 0.3905   validation AUPRC 0.6307
+epoch 21   train loss 0.3934   validation AUPRC 0.6311
+epoch 22   train loss 0.3980   validation AUPRC 0.6329
+epoch 23   train loss 0.4105   validation AUPRC 0.6305
+epoch 24   train loss 0.3932   validation AUPRC 0.6313
+epoch 25   train loss 0.3993   validation AUPRC 0.6343
+epoch 26   train loss 0.3905   validation AUPRC 0.6312
+epoch 27   train loss 0.3960   validation AUPRC 0.6312
+epoch 28   train loss 0.3913   validation AUPRC 0.6364
+epoch 29   train loss 0.3986   validation AUPRC 0.6329
+epoch 30   train loss 0.3947   validation AUPRC 0.6348
+
+Complete training history:
+ epoch  train loss  validation AUPRC
+     1    0.592717          0.654582
+     2    0.508579          0.679710
+     3    0.467855          0.685908
+     4    0.456479          0.680900
+     5    0.444138          0.686194
+     6    0.435268          0.687197
+     7    0.426036          0.668293
+     8    0.418229          0.659478
+     9    0.409539          0.636310
+    10    0.405332          0.635433
+    11    0.409557          0.641773
+    12    0.418073          0.636428
+    13    0.414980          0.634490
+    14    0.417140          0.631539
+    15    0.396571          0.634796
+    16    0.397456          0.650693
+    17    0.400626          0.631904
+    18    0.395250          0.633440
+    19    0.401860          0.632084
+    20    0.390516          0.630728
+    21    0.393352          0.631065
+    22    0.398012          0.632889
+    23    0.410490          0.630492
+    24    0.393153          0.631298
+    25    0.399313          0.634285
+    26    0.390544          0.631233
+    27    0.395985          0.631185
+    28    0.391260          0.636393
+    29    0.398624          0.632874
+    30    0.394669          0.634832
+Best Epoch: 6 | Train Loss: 0.4353 | Val AUPRC: 0.6872
+
+Clean test metrics:
+AUPRC            0.589097
+AUROC            0.951383
+F1               0.666667
+MCC              0.667544
+Precision        0.625000
+Recall           0.714286
+threshold        0.529030
+TP              70.000000
+FP              42.000000
+FN              28.000000
+TN           56822.000000
+
+Noise evaluation:
+          AUPRC     AUROC        F1       MCC  Precision    Recall  recalibrated threshold  clean threshold  fixed F1  fixed MCC  fixed Precision  fixed Recall  score mean  score std  score max abs change  Spearman rho
+p                                                                                                                                                                                                                         
+0.000  0.589097  0.951383  0.666667  0.667544   0.625000  0.714286                0.529030          0.52903  0.666667   0.667544         0.625000      0.714286    0.290955   0.026718              0.000000      1.000000
+0.005  0.570999  0.932856  0.636364  0.635763   0.630000  0.642857                0.539468          0.52903  0.628019   0.628235         0.596330      0.663265    0.299788   0.031919              0.104682      0.398056
+0.010  0.571745  0.889820  0.624339  0.624145   0.648352  0.602041                0.559771          0.52903  0.597156   0.597931         0.557522      0.642857    0.307982   0.031391              0.098661      0.387213
+0.050  0.557437  0.900569  0.611765  0.618496   0.722222  0.530612                0.564098          0.52903  0.626866   0.626401         0.611650      0.642857    0.366044   0.028066              0.186758      0.283203
+0.100  0.512328  0.883436  0.617284  0.630852   0.781250  0.510204                0.555435          0.52903  0.615385   0.614733         0.618557      0.612245    0.418984   0.025371              0.239894      0.184853
+0.500  0.001612  0.489996  0.000000 -0.001576   0.000000  0.000000                0.569853          0.52903  0.001239  -0.009332         0.000629      0.040816    0.499972   0.023381              0.482089     -0.001753
+
+Fixed-clean-threshold noise metrics:
+       fixed F1  fixed MCC  fixed Precision  fixed Recall  clean threshold  recalibrated threshold  score mean  score std  score max abs change
+p                                                                                                                                              
+0.000  0.666667   0.667544         0.625000      0.714286          0.52903                0.529030    0.290955   0.026718              0.000000
+0.005  0.628019   0.628235         0.596330      0.663265          0.52903                0.539468    0.299788   0.031919              0.104682
+0.010  0.597156   0.597931         0.557522      0.642857          0.52903                0.559771    0.307982   0.031391              0.098661
+0.050  0.626866   0.626401         0.611650      0.642857          0.52903                0.564098    0.366044   0.028066              0.186758
+0.100  0.615385   0.614733         0.618557      0.612245          0.52903                0.555435    0.418984   0.025371              0.239894
+0.500  0.001239  -0.009332         0.000629      0.040816          0.52903                0.569853    0.499972   0.023381              0.482089
+
+================================================================================
+SEED 1
+================================================================================
+Estimated noisy shots for seed 1: 583,290,880
+
+--- GA initialization (one-level light-cone VQC) ---
+GA generation  1 | fitness: 0.656555 | train AUPRC: 0.889579 | validation AUPRC: 0.561518 | BCE: 0.689937
+GA generation  2 | fitness: 0.656555 | train AUPRC: 0.889579 | validation AUPRC: 0.561518 | BCE: 0.689937
+GA generation  3 | fitness: 0.711427 | train AUPRC: 0.942469 | validation AUPRC: 0.652062 | BCE: 0.858385
+GA generation  4 | fitness: 0.711427 | train AUPRC: 0.942469 | validation AUPRC: 0.652062 | BCE: 0.858385
+GA generation  5 | fitness: 0.748496 | train AUPRC: 0.952587 | validation AUPRC: 0.682540 | BCE: 0.690677
+GA generation  6 | fitness: 0.748496 | train AUPRC: 0.952587 | validation AUPRC: 0.682540 | BCE: 0.690677
+GA generation  7 | fitness: 0.748496 | train AUPRC: 0.952587 | validation AUPRC: 0.682540 | BCE: 0.690677
+GA generation  8 | fitness: 0.768572 | train AUPRC: 0.960358 | validation AUPRC: 0.719811 | BCE: 0.715125
+GA generation  9 | fitness: 0.768572 | train AUPRC: 0.960358 | validation AUPRC: 0.719811 | BCE: 0.715125
+GA generation 10 | fitness: 0.768572 | train AUPRC: 0.960358 | validation AUPRC: 0.719811 | BCE: 0.715125
+GA initialization completed; Adam fine-tuning will start next.
+
+--- Adam fine-tuning (30 epochs maximum) ---
+epoch  1   train loss 0.6042   validation AUPRC 0.6756
+epoch  2   train loss 0.4994   validation AUPRC 0.6601
+epoch  3   train loss 0.4728   validation AUPRC 0.6614
+epoch  4   train loss 0.4604   validation AUPRC 0.6637
+epoch  5   train loss 0.4582   validation AUPRC 0.6596
+epoch  6   train loss 0.4419   validation AUPRC 0.6565
+epoch  7   train loss 0.4274   validation AUPRC 0.6517
+epoch  8   train loss 0.4206   validation AUPRC 0.6391
+epoch  9   train loss 0.4251   validation AUPRC 0.6170
+epoch 10   train loss 0.4184   validation AUPRC 0.6104
+epoch 11   train loss 0.4093   validation AUPRC 0.6093
+epoch 12   train loss 0.4077   validation AUPRC 0.6003
+epoch 13   train loss 0.4077   validation AUPRC 0.5923
+epoch 14   train loss 0.4159   validation AUPRC 0.5928
+epoch 15   train loss 0.3962   validation AUPRC 0.5863
+epoch 16   train loss 0.3941   validation AUPRC 0.5835
+epoch 17   train loss 0.3960   validation AUPRC 0.5794
+epoch 18   train loss 0.3968   validation AUPRC 0.5788
+epoch 19   train loss 0.3902   validation AUPRC 0.5781
+epoch 20   train loss 0.3936   validation AUPRC 0.5789
+epoch 21   train loss 0.3992   validation AUPRC 0.5786
+epoch 22   train loss 0.3946   validation AUPRC 0.5772
+epoch 23   train loss 0.3895   validation AUPRC 0.5787
+epoch 24   train loss 0.3949   validation AUPRC 0.5773
+epoch 25   train loss 0.3861   validation AUPRC 0.5793
+epoch 26   train loss 0.4037   validation AUPRC 0.5775
+epoch 27   train loss 0.3928   validation AUPRC 0.5791
+epoch 28   train loss 0.3910   validation AUPRC 0.5848
+epoch 29   train loss 0.3939   validation AUPRC 0.5841
+epoch 30   train loss 0.3916   validation AUPRC 0.5866
+
+Complete training history:
+ epoch  train loss  validation AUPRC
+     1    0.604231          0.675608
+     2    0.499418          0.660134
+     3    0.472829          0.661420
+     4    0.460446          0.663719
+     5    0.458220          0.659551
+     6    0.441944          0.656480
+     7    0.427429          0.651729
+     8    0.420615          0.639079
+     9    0.425056          0.616962
+    10    0.418415          0.610358
+    11    0.409255          0.609311
+    12    0.407739          0.600297
+    13    0.407691          0.592320
+    14    0.415928          0.592751
+    15    0.396178          0.586285
+    16    0.394112          0.583492
+    17    0.395972          0.579432
+    18    0.396823          0.578844
+    19    0.390219          0.578129
+    20    0.393557          0.578917
+    21    0.399217          0.578585
+    22    0.394608          0.577233
+    23    0.389491          0.578718
+    24    0.394863          0.577252
+    25    0.386142          0.579311
+    26    0.403720          0.577488
+    27    0.392822          0.579058
+    28    0.390977          0.584754
+    29    0.393917          0.584099
+    30    0.391570          0.586562
+Best Epoch: 1 | Train Loss: 0.6042 | Val AUPRC: 0.6756
+
+Clean test metrics:
+AUPRC            0.751681
+AUROC            0.967873
+F1               0.816327
+MCC              0.816010
+Precision        0.816327
+Recall           0.816327
+threshold        0.650684
+TP              80.000000
+FP              18.000000
+FN              18.000000
+TN           56846.000000
+
+Noise evaluation:
+          AUPRC     AUROC        F1       MCC  Precision    Recall  recalibrated threshold  clean threshold  fixed F1  fixed MCC  fixed Precision  fixed Recall  score mean  score std  score max abs change  Spearman rho
+p                                                                                                                                                                                                                         
+0.000  0.751681  0.967873  0.816327  0.816010   0.816327  0.816327                0.650684         0.650684  0.816327   0.816010         0.816327      0.816327    0.498059   0.016362              0.000000      1.000000
+0.005  0.736350  0.939466  0.779487  0.779119   0.783505  0.775510                0.649134         0.650684  0.779487   0.779119         0.783505      0.775510    0.498098   0.028277              0.099921      0.267695
+0.010  0.729073  0.939371  0.765027  0.766594   0.823529  0.714286                0.664976         0.650684  0.760417   0.760178         0.776596      0.744898    0.498256   0.027822              0.102365      0.253645
+0.050  0.707605  0.917253  0.768362  0.772483   0.860759  0.693878                0.616474         0.650684  0.691824   0.710987         0.901639      0.561224    0.498837   0.025798              0.135753      0.182639
+0.100  0.567920  0.907918  0.637500  0.653826   0.822581  0.520408                0.588416         0.650684  0.380952   0.457749         0.857143      0.244898    0.499122   0.024275              0.252220      0.113765
+0.500  0.001596  0.479506  0.002718 -0.004468   0.001370  0.173469                0.519034         0.650684  0.000000   0.000000         0.000000      0.000000    0.499880   0.023504              0.459665     -0.005540
+
+Fixed-clean-threshold noise metrics:
+       fixed F1  fixed MCC  fixed Precision  fixed Recall  clean threshold  recalibrated threshold  score mean  score std  score max abs change
+p                                                                                                                                              
+0.000  0.816327   0.816010         0.816327      0.816327         0.650684                0.650684    0.498059   0.016362              0.000000
+0.005  0.779487   0.779119         0.783505      0.775510         0.650684                0.649134    0.498098   0.028277              0.099921
+0.010  0.760417   0.760178         0.776596      0.744898         0.650684                0.664976    0.498256   0.027822              0.102365
+0.050  0.691824   0.710987         0.901639      0.561224         0.650684                0.616474    0.498837   0.025798              0.135753
+0.100  0.380952   0.457749         0.857143      0.244898         0.650684                0.588416    0.499122   0.024275              0.252220
+0.500  0.000000   0.000000         0.000000      0.000000         0.650684                0.519034    0.499880   0.023504              0.459665
+
+================================================================================
+SEED 2
+================================================================================
+Estimated noisy shots for seed 2: 583,290,880
+
+--- GA initialization (one-level light-cone VQC) ---
+GA generation  1 | fitness: 0.811313 | train AUPRC: 0.864883 | validation AUPRC: 0.889106 | BCE: 0.656820
+GA generation  2 | fitness: 0.863246 | train AUPRC: 0.954007 | validation AUPRC: 0.889677 | BCE: 0.585958
+GA generation  3 | fitness: 0.863246 | train AUPRC: 0.954007 | validation AUPRC: 0.889677 | BCE: 0.585958
+GA generation  4 | fitness: 0.863246 | train AUPRC: 0.954007 | validation AUPRC: 0.889677 | BCE: 0.585958
+GA generation  5 | fitness: 0.869395 | train AUPRC: 0.957356 | validation AUPRC: 0.889909 | BCE: 0.542374
+GA generation  6 | fitness: 0.876227 | train AUPRC: 0.966438 | validation AUPRC: 0.891003 | BCE: 0.524930
+GA generation  7 | fitness: 0.876227 | train AUPRC: 0.966438 | validation AUPRC: 0.891003 | BCE: 0.524930
+GA generation  8 | fitness: 0.876227 | train AUPRC: 0.966438 | validation AUPRC: 0.891003 | BCE: 0.524930
+GA generation  9 | fitness: 0.876227 | train AUPRC: 0.966438 | validation AUPRC: 0.891003 | BCE: 0.524930
+GA generation 10 | fitness: 0.876227 | train AUPRC: 0.966438 | validation AUPRC: 0.891003 | BCE: 0.524930
+GA initialization completed; Adam fine-tuning will start next.
+
+--- Adam fine-tuning (30 epochs maximum) ---
+epoch  1   train loss 0.5051   validation AUPRC 0.6560
+epoch  2   train loss 0.4771   validation AUPRC 0.6335
+epoch  3   train loss 0.4578   validation AUPRC 0.6334
+epoch  4   train loss 0.4442   validation AUPRC 0.6365
+epoch  5   train loss 0.4343   validation AUPRC 0.6405
+epoch  6   train loss 0.4413   validation AUPRC 0.6298
+epoch  7   train loss 0.4198   validation AUPRC 0.6196
+epoch  8   train loss 0.4144   validation AUPRC 0.5845
+epoch  9   train loss 0.4163   validation AUPRC 0.5791
+epoch 10   train loss 0.4018   validation AUPRC 0.5732
+epoch 11   train loss 0.3952   validation AUPRC 0.5687
+epoch 12   train loss 0.3939   validation AUPRC 0.5665
+epoch 13   train loss 0.4019   validation AUPRC 0.5682
+epoch 14   train loss 0.4052   validation AUPRC 0.5662
+epoch 15   train loss 0.4011   validation AUPRC 0.5646
+epoch 16   train loss 0.4014   validation AUPRC 0.5662
+epoch 17   train loss 0.3923   validation AUPRC 0.5660
+epoch 18   train loss 0.3904   validation AUPRC 0.5652
+epoch 19   train loss 0.3911   validation AUPRC 0.5679
+epoch 20   train loss 0.3872   validation AUPRC 0.5656
+epoch 21   train loss 0.3952   validation AUPRC 0.5720
+epoch 22   train loss 0.3932   validation AUPRC 0.5684
+epoch 23   train loss 0.3841   validation AUPRC 0.5657
+epoch 24   train loss 0.3931   validation AUPRC 0.5707
+epoch 25   train loss 0.3936   validation AUPRC 0.5695
+epoch 26   train loss 0.3974   validation AUPRC 0.5681
+epoch 27   train loss 0.3949   validation AUPRC 0.5664
+epoch 28   train loss 0.3903   validation AUPRC 0.5710
+epoch 29   train loss 0.3920   validation AUPRC 0.5710
+epoch 30   train loss 0.3904   validation AUPRC 0.5665
+
+Complete training history:
+ epoch  train loss  validation AUPRC
+     1    0.505124          0.655993
+     2    0.477073          0.633524
+     3    0.457842          0.633449
+     4    0.444205          0.636453
+     5    0.434258          0.640479
+     6    0.441307          0.629797
+     7    0.419794          0.619575
+     8    0.414407          0.584526
+     9    0.416325          0.579076
+    10    0.401771          0.573160
+    11    0.395227          0.568662
+    12    0.393884          0.566532
+    13    0.401945          0.568166
+    14    0.405191          0.566248
+    15    0.401127          0.564570
+    16    0.401410          0.566180
+    17    0.392262          0.566004
+    18    0.390426          0.565223
+    19    0.391078          0.567880
+    20    0.387151          0.565614
+    21    0.395244          0.571963
+    22    0.393227          0.568400
+    23    0.384107          0.565711
+    24    0.393090          0.570723
+    25    0.393612          0.569534
+    26    0.397404          0.568105
+    27    0.394861          0.566441
+    28    0.390263          0.571028
+    29    0.392036          0.571025
+    30    0.390370          0.566526
+Best Epoch: 1 | Train Loss: 0.5051 | Val AUPRC: 0.6560
+
+Clean test metrics:
+AUPRC            0.692701
+AUROC            0.973144
+F1               0.757282
+MCC              0.757739
+Precision        0.722222
+Recall           0.795918
+threshold        0.560164
+TP              78.000000
+FP              30.000000
+FN              20.000000
+TN           56834.000000
+
+Noise evaluation:
+          AUPRC     AUROC        F1       MCC  Precision    Recall  recalibrated threshold  clean threshold  fixed F1  fixed MCC  fixed Precision  fixed Recall  score mean  score std  score max abs change  Spearman rho
+p                                                                                                                                                                                                                         
+0.000  0.692701  0.973144  0.757282  0.757739   0.722222  0.795918                0.560164         0.560164  0.757282   0.757739         0.722222      0.795918    0.388645   0.019785              0.000000      1.000000
+0.005  0.676219  0.936183  0.733333  0.735837   0.804878  0.673469                0.585575         0.560164  0.722772   0.722600         0.701923      0.744898    0.393699   0.029012              0.100063      0.304555
+0.010  0.660707  0.935310  0.692683  0.692800   0.663551  0.724490                0.561215         0.560164  0.692683   0.692800         0.663551      0.724490    0.398581   0.028761              0.119452      0.293768
+0.050  0.637840  0.920475  0.691892  0.692622   0.735632  0.653061                0.559771         0.560164  0.695652   0.696650         0.744186      0.653061    0.430780   0.026208              0.147194      0.225516
+0.100  0.593390  0.907349  0.632768  0.635889   0.708861  0.571429                0.551091         0.560164  0.625000   0.640979         0.806452      0.510204    0.458641   0.024469              0.240598      0.133726
+0.500  0.002037  0.489783  0.009512  0.010162   0.005384  0.040816                0.552540         0.560164  0.000000  -0.002844         0.000000      0.000000    0.500015   0.023323              0.453577     -0.004092
+
+Fixed-clean-threshold noise metrics:
+       fixed F1  fixed MCC  fixed Precision  fixed Recall  clean threshold  recalibrated threshold  score mean  score std  score max abs change
+p                                                                                                                                              
+0.000  0.757282   0.757739         0.722222      0.795918         0.560164                0.560164    0.388645   0.019785              0.000000
+0.005  0.722772   0.722600         0.701923      0.744898         0.560164                0.585575    0.393699   0.029012              0.100063
+0.010  0.692683   0.692800         0.663551      0.724490         0.560164                0.561215    0.398581   0.028761              0.119452
+0.050  0.695652   0.696650         0.744186      0.653061         0.560164                0.559771    0.430780   0.026208              0.147194
+0.100  0.625000   0.640979         0.806452      0.510204         0.560164                0.551091    0.458641   0.024469              0.240598
+0.500  0.000000  -0.002844         0.000000      0.000000         0.560164                0.552540    0.500015   0.023323              0.453577
+
+================================================================================
+SEED 3
+================================================================================
+Estimated noisy shots for seed 3: 583,290,880
+
+--- GA initialization (one-level light-cone VQC) ---
+GA generation  1 | fitness: 0.744521 | train AUPRC: 0.848283 | validation AUPRC: 0.778930 | BCE: 0.690856
+GA generation  2 | fitness: 0.808805 | train AUPRC: 0.963245 | validation AUPRC: 0.779183 | BCE: 0.624089
+GA generation  3 | fitness: 0.808805 | train AUPRC: 0.963245 | validation AUPRC: 0.779183 | BCE: 0.624089
+GA generation  4 | fitness: 0.808805 | train AUPRC: 0.963245 | validation AUPRC: 0.779183 | BCE: 0.624089
+GA generation  5 | fitness: 0.808805 | train AUPRC: 0.963245 | validation AUPRC: 0.779183 | BCE: 0.624089
+GA generation  6 | fitness: 0.811046 | train AUPRC: 0.948081 | validation AUPRC: 0.780916 | BCE: 0.534524
+GA generation  7 | fitness: 0.811046 | train AUPRC: 0.948081 | validation AUPRC: 0.780916 | BCE: 0.534524
+GA generation  8 | fitness: 0.811046 | train AUPRC: 0.948081 | validation AUPRC: 0.780916 | BCE: 0.534524
+GA generation  9 | fitness: 0.811665 | train AUPRC: 0.971053 | validation AUPRC: 0.780188 | BCE: 0.639563
+GA generation 10 | fitness: 0.821392 | train AUPRC: 0.965808 | validation AUPRC: 0.780223 | BCE: 0.516230
+GA initialization completed; Adam fine-tuning will start next.
+
+--- Adam fine-tuning (30 epochs maximum) ---
+epoch  1   train loss 0.4801   validation AUPRC 0.6025
+epoch  2   train loss 0.4488   validation AUPRC 0.6185
+epoch  3   train loss 0.4350   validation AUPRC 0.6194
+epoch  4   train loss 0.4222   validation AUPRC 0.6246
+epoch  5   train loss 0.4197   validation AUPRC 0.6163
+epoch  6   train loss 0.4144   validation AUPRC 0.6173
+epoch  7   train loss 0.3970   validation AUPRC 0.6070
+epoch  8   train loss 0.4026   validation AUPRC 0.6018
+epoch  9   train loss 0.3936   validation AUPRC 0.5646
+epoch 10   train loss 0.3965   validation AUPRC 0.5674
+epoch 11   train loss 0.3867   validation AUPRC 0.5543
+epoch 12   train loss 0.3868   validation AUPRC 0.5472
+epoch 13   train loss 0.3876   validation AUPRC 0.5450
+epoch 14   train loss 0.3810   validation AUPRC 0.5456
+epoch 15   train loss 0.3796   validation AUPRC 0.5490
+epoch 16   train loss 0.3792   validation AUPRC 0.5514
+epoch 17   train loss 0.3929   validation AUPRC 0.5507
+epoch 18   train loss 0.3986   validation AUPRC 0.5474
+epoch 19   train loss 0.3998   validation AUPRC 0.5438
+epoch 20   train loss 0.3789   validation AUPRC 0.5417
+epoch 21   train loss 0.3795   validation AUPRC 0.5438
+epoch 22   train loss 0.3802   validation AUPRC 0.5416
+epoch 23   train loss 0.3797   validation AUPRC 0.5385
+epoch 24   train loss 0.3870   validation AUPRC 0.5456
+epoch 25   train loss 0.3860   validation AUPRC 0.5404
+epoch 26   train loss 0.3788   validation AUPRC 0.5388
+epoch 27   train loss 0.3884   validation AUPRC 0.5552
+epoch 28   train loss 0.3909   validation AUPRC 0.5389
+epoch 29   train loss 0.3806   validation AUPRC 0.5432
+epoch 30   train loss 0.3829   validation AUPRC 0.5410
+
+Complete training history:
+ epoch  train loss  validation AUPRC
+     1    0.480070          0.602481
+     2    0.448796          0.618452
+     3    0.434956          0.619355
+     4    0.422200          0.624608
+     5    0.419714          0.616275
+     6    0.414379          0.617339
+     7    0.397028          0.606959
+     8    0.402597          0.601753
+     9    0.393561          0.564645
+    10    0.396519          0.567390
+    11    0.386672          0.554279
+    12    0.386788          0.547188
+    13    0.387586          0.545017
+    14    0.380965          0.545580
+    15    0.379566          0.548988
+    16    0.379239          0.551358
+    17    0.392934          0.550713
+    18    0.398567          0.547369
+    19    0.399771          0.543824
+    20    0.378920          0.541686
+    21    0.379548          0.543786
+    22    0.380223          0.541615
+    23    0.379732          0.538480
+    24    0.387000          0.545575
+    25    0.385959          0.540411
+    26    0.378775          0.538758
+    27    0.388446          0.555239
+    28    0.390857          0.538934
+    29    0.380629          0.543203
+    30    0.382874          0.540950
+Best Epoch: 4 | Train Loss: 0.4222 | Val AUPRC: 0.6246
+
+Clean test metrics:
+AUPRC            0.645343
+AUROC            0.962815
+F1               0.672646
+MCC              0.677013
+Precision        0.600000
+Recall           0.765306
+threshold        0.595302
+TP              75.000000
+FP              50.000000
+FN              23.000000
+TN           56814.000000
+
+Noise evaluation:
+          AUPRC     AUROC        F1       MCC  Precision    Recall  recalibrated threshold  clean threshold  fixed F1  fixed MCC  fixed Precision  fixed Recall  score mean  score std  score max abs change  Spearman rho
+p                                                                                                                                                                                                                         
+0.000  0.645343  0.962815  0.672646  0.677013   0.600000  0.765306                0.595302         0.595302  0.672646   0.677013         0.600000      0.765306    0.356239   0.026721              0.000000      1.000000
+0.005  0.637319  0.941428  0.647399  0.652683   0.746667  0.571429                0.674050         0.595302  0.627803   0.631749         0.560000      0.714286    0.362613   0.033441              0.100596      0.401601
+0.010  0.637441  0.941129  0.647887  0.649311   0.600000  0.704082                0.592667         0.595302  0.644550   0.645533         0.601770      0.693878    0.368845   0.032836              0.108163      0.385763
+0.050  0.613240  0.929721  0.644231  0.644660   0.609091  0.683673                0.571288         0.595302  0.641711   0.641870         0.674157      0.612245    0.410013   0.028719              0.151392      0.292015
+0.100  0.580975  0.922983  0.621951  0.633640   0.772727  0.520408                0.584153         0.595302  0.580645   0.601597         0.789474      0.459184    0.445896   0.025508              0.251050      0.188995
+0.500  0.001887  0.518519  0.005233  0.004539   0.002758  0.051020                0.543833         0.595302  0.000000  -0.000174         0.000000      0.000000    0.499906   0.023392              0.492165     -0.000383
+
+Fixed-clean-threshold noise metrics:
+       fixed F1  fixed MCC  fixed Precision  fixed Recall  clean threshold  recalibrated threshold  score mean  score std  score max abs change
+p                                                                                                                                              
+0.000  0.672646   0.677013         0.600000      0.765306         0.595302                0.595302    0.356239   0.026721              0.000000
+0.005  0.627803   0.631749         0.560000      0.714286         0.595302                0.674050    0.362613   0.033441              0.100596
+0.010  0.644550   0.645533         0.601770      0.693878         0.595302                0.592667    0.368845   0.032836              0.108163
+0.050  0.641711   0.641870         0.674157      0.612245         0.595302                0.571288    0.410013   0.028719              0.151392
+0.100  0.580645   0.601597         0.789474      0.459184         0.595302                0.584153    0.445896   0.025508              0.251050
+0.500  0.000000  -0.000174         0.000000      0.000000         0.595302                0.543833    0.499906   0.023392              0.492165
+
+================================================================================
+SEED 4
+================================================================================
+Estimated noisy shots for seed 4: 583,290,880
+
+--- GA initialization (one-level light-cone VQC) ---
+GA generation  1 | fitness: 0.579159 | train AUPRC: 0.931157 | validation AUPRC: 0.364103 | BCE: 0.684710
+GA generation  2 | fitness: 0.693378 | train AUPRC: 0.939380 | validation AUPRC: 0.558661 | BCE: 0.556428
+GA generation  3 | fitness: 0.693378 | train AUPRC: 0.939380 | validation AUPRC: 0.558661 | BCE: 0.556428
+GA generation  4 | fitness: 0.810598 | train AUPRC: 0.956242 | validation AUPRC: 0.780608 | BCE: 0.578269
+GA generation  5 | fitness: 0.810598 | train AUPRC: 0.956242 | validation AUPRC: 0.780608 | BCE: 0.578269
+GA generation  6 | fitness: 0.818721 | train AUPRC: 0.963681 | validation AUPRC: 0.779971 | BCE: 0.531046
+GA generation  7 | fitness: 0.821197 | train AUPRC: 0.964159 | validation AUPRC: 0.779968 | BCE: 0.508668
+GA generation  8 | fitness: 0.821197 | train AUPRC: 0.964159 | validation AUPRC: 0.779968 | BCE: 0.508668
+GA generation  9 | fitness: 0.821197 | train AUPRC: 0.964159 | validation AUPRC: 0.779968 | BCE: 0.508668
+GA generation 10 | fitness: 0.821197 | train AUPRC: 0.964159 | validation AUPRC: 0.779968 | BCE: 0.508668
+GA initialization completed; Adam fine-tuning will start next.
+
+--- Adam fine-tuning (30 epochs maximum) ---
+epoch  1   train loss 0.4964   validation AUPRC 0.6694
+epoch  2   train loss 0.4644   validation AUPRC 0.6324
+epoch  3   train loss 0.4601   validation AUPRC 0.6591
+epoch  4   train loss 0.4338   validation AUPRC 0.6564
+epoch  5   train loss 0.4266   validation AUPRC 0.6453
+epoch  6   train loss 0.4275   validation AUPRC 0.6271
+epoch  7   train loss 0.4056   validation AUPRC 0.6155
+epoch  8   train loss 0.3979   validation AUPRC 0.6131
+epoch  9   train loss 0.4027   validation AUPRC 0.6102
+epoch 10   train loss 0.3836   validation AUPRC 0.6098
+epoch 11   train loss 0.3950   validation AUPRC 0.6053
+epoch 12   train loss 0.3945   validation AUPRC 0.6006
+epoch 13   train loss 0.3891   validation AUPRC 0.5837
+epoch 14   train loss 0.3914   validation AUPRC 0.5751
+epoch 15   train loss 0.3843   validation AUPRC 0.5827
+epoch 16   train loss 0.3849   validation AUPRC 0.5798
+epoch 17   train loss 0.3817   validation AUPRC 0.5734
+epoch 18   train loss 0.3794   validation AUPRC 0.5721
+epoch 19   train loss 0.4040   validation AUPRC 0.5745
+epoch 20   train loss 0.3948   validation AUPRC 0.5712
+epoch 21   train loss 0.3923   validation AUPRC 0.5702
+epoch 22   train loss 0.3794   validation AUPRC 0.5801
+epoch 23   train loss 0.3796   validation AUPRC 0.5736
+epoch 24   train loss 0.3831   validation AUPRC 0.5734
+epoch 25   train loss 0.3817   validation AUPRC 0.5730
+epoch 26   train loss 0.3845   validation AUPRC 0.5548
+epoch 27   train loss 0.3989   validation AUPRC 0.5622
+epoch 28   train loss 0.3849   validation AUPRC 0.5749
+epoch 29   train loss 0.4047   validation AUPRC 0.5740
+epoch 30   train loss 0.3856   validation AUPRC 0.5749
+
+Complete training history:
+ epoch  train loss  validation AUPRC
+     1    0.496434          0.669419
+     2    0.464408          0.632357
+     3    0.460061          0.659083
+     4    0.433780          0.656415
+     5    0.426645          0.645278
+     6    0.427527          0.627110
+     7    0.405633          0.615463
+     8    0.397878          0.613095
+     9    0.402706          0.610237
+    10    0.383589          0.609838
+    11    0.395036          0.605303
+    12    0.394459          0.600603
+    13    0.389059          0.583688
+    14    0.391423          0.575139
+    15    0.384278          0.582736
+    16    0.384925          0.579806
+    17    0.381718          0.573422
+    18    0.379431          0.572088
+    19    0.403967          0.574483
+    20    0.394810          0.571219
+    21    0.392348          0.570212
+    22    0.379437          0.580120
+    23    0.379642          0.573625
+    24    0.383128          0.573388
+    25    0.381678          0.573023
+    26    0.384550          0.554812
+    27    0.398880          0.562206
+    28    0.384858          0.574908
+    29    0.404726          0.574034
+    30    0.385624          0.574936
+Best Epoch: 1 | Train Loss: 0.4964 | Val AUPRC: 0.6694
+
+Clean test metrics:
+AUPRC            0.657075
+AUROC            0.959015
+F1               0.752688
+MCC              0.753378
+Precision        0.795455
+Recall           0.714286
+threshold        0.527745
+TP              70.000000
+FP              18.000000
+FN              28.000000
+TN           56846.000000
+
+Noise evaluation:
+          AUPRC     AUROC        F1       MCC  Precision    Recall  recalibrated threshold  clean threshold  fixed F1  fixed MCC  fixed Precision  fixed Recall  score mean  score std  score max abs change  Spearman rho
+p                                                                                                                                                                                                                         
+0.000  0.657075  0.959015  0.752688  0.753378   0.795455  0.714286                0.527745         0.527745  0.752688   0.753378         0.795455      0.714286    0.333739   0.022331              0.000000      1.000000
+0.005  0.657461  0.931130  0.752809  0.756315   0.837500  0.683673                0.558327         0.527745  0.755102   0.754680         0.755102      0.755102    0.341033   0.029747              0.102033      0.327729
+0.010  0.638111  0.918495  0.726257  0.729136   0.802469  0.663265                0.548190         0.527745  0.717949   0.717475         0.721649      0.714286    0.347795   0.029284              0.108066      0.316884
+0.050  0.631457  0.933496  0.720430  0.721020   0.761364  0.683673                0.532182         0.527745  0.725389   0.725011         0.736842      0.714286    0.395099   0.026690              0.165322      0.235539
+0.100  0.590574  0.896145  0.674699  0.685560   0.823529  0.571429                0.546738         0.527745  0.677596   0.678800         0.729412      0.632653    0.437056   0.024662              0.233968      0.156274
+0.500  0.001919  0.545129  0.000000 -0.001381   0.000000  0.000000                0.571288         0.527745  0.003390  -0.000013         0.001719      0.122449    0.499730   0.023433              0.449460      0.003189
+
+Fixed-clean-threshold noise metrics:
+       fixed F1  fixed MCC  fixed Precision  fixed Recall  clean threshold  recalibrated threshold  score mean  score std  score max abs change
+p                                                                                                                                              
+0.000  0.752688   0.753378         0.795455      0.714286         0.527745                0.527745    0.333739   0.022331              0.000000
+0.005  0.755102   0.754680         0.755102      0.755102         0.527745                0.558327    0.341033   0.029747              0.102033
+0.010  0.717949   0.717475         0.721649      0.714286         0.527745                0.548190    0.347795   0.029284              0.108066
+0.050  0.725389   0.725011         0.736842      0.714286         0.527745                0.532182    0.395099   0.026690              0.165322
+0.100  0.677596   0.678800         0.729412      0.632653         0.527745                0.546738    0.437056   0.024662              0.233968
+0.500  0.003390  -0.000013         0.001719      0.122449         0.527745                0.571288    0.499730   0.023433              0.449460
+
+================================================================================
+ALL SEEDS SUMMARY
+================================================================================
+ seed  noise    AUPRC    AUROC       F1       MCC  Precision   Recall  recalibrated threshold  clean threshold  fixed F1  fixed MCC  fixed Precision  fixed Recall  score mean  score std  score max abs change  Spearman rho
+    0  0.000 0.589097 0.951383 0.666667  0.667544   0.625000 0.714286                0.529030         0.529030  0.666667   0.667544         0.625000      0.714286    0.290955   0.026718              0.000000      1.000000
+    0  0.005 0.570999 0.932856 0.636364  0.635763   0.630000 0.642857                0.539468         0.529030  0.628019   0.628235         0.596330      0.663265    0.299788   0.031919              0.104682      0.398056
+    0  0.010 0.571745 0.889820 0.624339  0.624145   0.648352 0.602041                0.559771         0.529030  0.597156   0.597931         0.557522      0.642857    0.307982   0.031391              0.098661      0.387213
+    0  0.050 0.557437 0.900569 0.611765  0.618496   0.722222 0.530612                0.564098         0.529030  0.626866   0.626401         0.611650      0.642857    0.366044   0.028066              0.186758      0.283203
+    0  0.100 0.512328 0.883436 0.617284  0.630852   0.781250 0.510204                0.555435         0.529030  0.615385   0.614733         0.618557      0.612245    0.418984   0.025371              0.239894      0.184853
+    0  0.500 0.001612 0.489996 0.000000 -0.001576   0.000000 0.000000                0.569853         0.529030  0.001239  -0.009332         0.000629      0.040816    0.499972   0.023381              0.482089     -0.001753
+    1  0.000 0.751681 0.967873 0.816327  0.816010   0.816327 0.816327                0.650684         0.650684  0.816327   0.816010         0.816327      0.816327    0.498059   0.016362              0.000000      1.000000
+    1  0.005 0.736350 0.939466 0.779487  0.779119   0.783505 0.775510                0.649134         0.650684  0.779487   0.779119         0.783505      0.775510    0.498098   0.028277              0.099921      0.267695
+    1  0.010 0.729073 0.939371 0.765027  0.766594   0.823529 0.714286                0.664976         0.650684  0.760417   0.760178         0.776596      0.744898    0.498256   0.027822              0.102365      0.253645
+    1  0.050 0.707605 0.917253 0.768362  0.772483   0.860759 0.693878                0.616474         0.650684  0.691824   0.710987         0.901639      0.561224    0.498837   0.025798              0.135753      0.182639
+    1  0.100 0.567920 0.907918 0.637500  0.653826   0.822581 0.520408                0.588416         0.650684  0.380952   0.457749         0.857143      0.244898    0.499122   0.024275              0.252220      0.113765
+    1  0.500 0.001596 0.479506 0.002718 -0.004468   0.001370 0.173469                0.519034         0.650684  0.000000   0.000000         0.000000      0.000000    0.499880   0.023504              0.459665     -0.005540
+    2  0.000 0.692701 0.973144 0.757282  0.757739   0.722222 0.795918                0.560164         0.560164  0.757282   0.757739         0.722222      0.795918    0.388645   0.019785              0.000000      1.000000
+    2  0.005 0.676219 0.936183 0.733333  0.735837   0.804878 0.673469                0.585575         0.560164  0.722772   0.722600         0.701923      0.744898    0.393699   0.029012              0.100063      0.304555
+    2  0.010 0.660707 0.935310 0.692683  0.692800   0.663551 0.724490                0.561215         0.560164  0.692683   0.692800         0.663551      0.724490    0.398581   0.028761              0.119452      0.293768
+    2  0.050 0.637840 0.920475 0.691892  0.692622   0.735632 0.653061                0.559771         0.560164  0.695652   0.696650         0.744186      0.653061    0.430780   0.026208              0.147194      0.225516
+    2  0.100 0.593390 0.907349 0.632768  0.635889   0.708861 0.571429                0.551091         0.560164  0.625000   0.640979         0.806452      0.510204    0.458641   0.024469              0.240598      0.133726
+    2  0.500 0.002037 0.489783 0.009512  0.010162   0.005384 0.040816                0.552540         0.560164  0.000000  -0.002844         0.000000      0.000000    0.500015   0.023323              0.453577     -0.004092
+    3  0.000 0.645343 0.962815 0.672646  0.677013   0.600000 0.765306                0.595302         0.595302  0.672646   0.677013         0.600000      0.765306    0.356239   0.026721              0.000000      1.000000
+    3  0.005 0.637319 0.941428 0.647399  0.652683   0.746667 0.571429                0.674050         0.595302  0.627803   0.631749         0.560000      0.714286    0.362613   0.033441              0.100596      0.401601
+    3  0.010 0.637441 0.941129 0.647887  0.649311   0.600000 0.704082                0.592667         0.595302  0.644550   0.645533         0.601770      0.693878    0.368845   0.032836              0.108163      0.385763
+    3  0.050 0.613240 0.929721 0.644231  0.644660   0.609091 0.683673                0.571288         0.595302  0.641711   0.641870         0.674157      0.612245    0.410013   0.028719              0.151392      0.292015
+    3  0.100 0.580975 0.922983 0.621951  0.633640   0.772727 0.520408                0.584153         0.595302  0.580645   0.601597         0.789474      0.459184    0.445896   0.025508              0.251050      0.188995
+    3  0.500 0.001887 0.518519 0.005233  0.004539   0.002758 0.051020                0.543833         0.595302  0.000000  -0.000174         0.000000      0.000000    0.499906   0.023392              0.492165     -0.000383
+    4  0.000 0.657075 0.959015 0.752688  0.753378   0.795455 0.714286                0.527745         0.527745  0.752688   0.753378         0.795455      0.714286    0.333739   0.022331              0.000000      1.000000
+    4  0.005 0.657461 0.931130 0.752809  0.756315   0.837500 0.683673                0.558327         0.527745  0.755102   0.754680         0.755102      0.755102    0.341033   0.029747              0.102033      0.327729
+    4  0.010 0.638111 0.918495 0.726257  0.729136   0.802469 0.663265                0.548190         0.527745  0.717949   0.717475         0.721649      0.714286    0.347795   0.029284              0.108066      0.316884
+    4  0.050 0.631457 0.933496 0.720430  0.721020   0.761364 0.683673                0.532182         0.527745  0.725389   0.725011         0.736842      0.714286    0.395099   0.026690              0.165322      0.235539
+    4  0.100 0.590574 0.896145 0.674699  0.685560   0.823529 0.571429                0.546738         0.527745  0.677596   0.678800         0.729412      0.632653    0.437056   0.024662              0.233968      0.156274
+    4  0.500 0.001919 0.545129 0.000000 -0.001381   0.000000 0.000000                0.571288         0.527745  0.003390  -0.000013         0.001719      0.122449    0.499730   0.023433              0.449460      0.003189
+
+Mean metrics by noise level:
+          AUPRC               AUROC           Spearman rho                  F1                 MCC            fixed F1           fixed MCC           score mean           score std           score max abs change          
+           mean       std      mean       std         mean       std      mean       std      mean       std      mean       std      mean       std       mean       std      mean       std                 mean       std
+noise                                                                                                                                                                                                                       
+0.000  0.667179  0.060141  0.962846  0.008328     1.000000  0.000000  0.733122  0.063173  0.734337  0.061903  0.733122  0.063173  0.734337  0.061903   0.373527  0.078161  0.022383  0.004489             0.000000  0.000000
+0.005  0.655670  0.060084  0.936213  0.004327     0.339927  0.058737  0.709878  0.064317  0.711944  0.063968  0.702637  0.071119  0.703277  0.069849   0.379046  0.074808  0.030479  0.002144             0.101459  0.001986
+0.010  0.647415  0.056473  0.924825  0.021522     0.327455  0.058450  0.691239  0.057070  0.692397  0.057814  0.682551  0.063551  0.682783  0.063010   0.384292  0.071739  0.030019  0.002047             0.107341  0.007874
+0.050  0.629516  0.053924  0.920303  0.012860     0.243782  0.044779  0.687336  0.061746  0.689856  0.061117  0.676288  0.040821  0.680184  0.043560   0.420154  0.049906  0.027096  0.001246             0.157284  0.019580
+0.100  0.569038  0.033229  0.903566  0.014753     0.155523  0.032404  0.636840  0.022663  0.647954  0.022867  0.575916  0.114389  0.598772  0.084167   0.451940  0.030063  0.024857  0.000551             0.243546  0.007831
+0.500  0.001810  0.000196  0.504587  0.026921    -0.001716  0.003395  0.003493  0.004008  0.001455  0.005866  0.000926  0.001478 -0.002473  0.004020   0.499901  0.000109  0.023406  0.000067             0.467391  0.018720
+
+Efficiency and shot-count comparison:
+GA candidate evaluations, all seeds: 800 (baseline: 480; change: 66.7%)
+Estimated GA circuit expressions, all seeds: 5,600,000 (baseline: 3,360,000; change: 66.7%)
+Total noisy shots: 2,916,454,400 (baseline: 2,916,454,400; change: 0.0%)
+More than 1,150,000 total shots: YES

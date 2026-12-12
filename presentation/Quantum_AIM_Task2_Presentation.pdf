@@ -1,0 +1,902 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R] /Count 10 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2135 >>
+stream
+0.059 0.090 0.165 rg 0.0 0.0 960.0 540.0 re f
+0.051 0.580 0.533 rg 0.0 0.0 18.0 540.0 re f
+BT /F2 12.0 Tf 0.176 0.831 0.749 rg 61.2 448.8 Td (QUANTUM-AIM  |  TASK 2 SUBMISSION) Tj ET
+BT /F2 36.0 Tf 1.000 1.000 1.000 rg 61.2 388.8 Td (Fraud on a Quantum Budget) Tj ET
+BT /F1 17.0 Tf 0.796 0.835 0.882 rg 61.2 346.6 Td (Noise-Resilient Light-Cone Data Re-uploading VQC with Genetic Pre-Initialization) Tj ET
+1.000 1.000 1.000 rg 61.2 129.6 198.0 118.8 re f
+0.8 w 0.796 0.835 0.882 RG 61.2 129.6 198.0 118.8 re S
+0.051 0.580 0.533 rg 61.2 129.6 5.8 118.8 re f
+BT /F2 22.0 Tf 0.051 0.580 0.533 rg 74.2 213.4 Td (-92.1%) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 74.2 189.4 Td (Noise locations reduced \(126 -> 10) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 74.2 176.9 Td (in 1L; 20 in 2L\)) Tj ET
+1.000 1.000 1.000 rg 277.2 129.6 198.0 118.8 re f
+0.8 w 0.796 0.835 0.882 RG 277.2 129.6 198.0 118.8 re S
+0.145 0.388 0.922 rg 277.2 129.6 5.8 118.8 re f
+BT /F2 22.0 Tf 0.145 0.388 0.922 rg 290.2 213.4 Td (0.682) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 290.2 189.4 Td (Clean Test AUPRC \(2L LC\) & 0.653) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 290.2 176.9 Td (Exact-DM across p<=0.5) Tj ET
+1.000 1.000 1.000 rg 493.2 129.6 198.0 118.8 re f
+0.8 w 0.796 0.835 0.882 RG 493.2 129.6 198.0 118.8 re S
+0.486 0.227 0.929 rg 493.2 129.6 5.8 118.8 re f
+BT /F2 22.0 Tf 0.486 0.227 0.929 rg 506.2 213.4 Td (0 Dead) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 506.2 189.4 Td (Trainable params \(8 in 1L / 16 in) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 506.2 176.9 Td (2L vs 12/32 dead in Base\)) Tj ET
+1.000 1.000 1.000 rg 709.2 129.6 190.8 118.8 re f
+0.8 w 0.796 0.835 0.882 RG 709.2 129.6 190.8 118.8 re S
+0.086 0.639 0.290 rg 709.2 129.6 5.8 118.8 re f
+BT /F2 22.0 Tf 0.086 0.639 0.290 rg 722.2 213.4 Td (-74.1%) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 722.2 189.4 Td (Circuit execution savings \(0.76M) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 722.2 176.9 Td (vs 2.92M Baseline\)) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 61.2 61.0 Td (ULB Credit Card Fraud Dataset \(284,807 tx, 0.173% fraud\) | PennyLane 0.45.1 + PyTorch 2.14.1 CUDA) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2904 >>
+stream
+0.973 0.980 0.988 rg 0.0 0.0 960.0 540.0 re f
+0.059 0.090 0.165 rg 0.0 464.4 960.0 75.6 re f
+0.051 0.580 0.533 rg 0.0 460.1 960.0 4.3 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 39.6 503.2 Td (1. End-to-End Pipeline: Data, Balancing & Encoding) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 39.6 481.5 Td (Leak-free preprocessing on the ULB Credit Card Fraud benchmark) Tj ET
+BT /F2 11.0 Tf 0.796 0.835 0.882 rg 889.2 503.8 Td (2/10) Tj ET
+1.000 1.000 1.000 rg 39.6 43.2 428.4 392.4 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 43.2 428.4 392.4 re S
+BT /F2 15.0 Tf 0.059 0.090 0.165 rg 57.6 404.0 Td (Leak-Free Split & Balancing Protocol) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 374.2 Td (- Dataset: 284,807 transactions, 30 numerical features \(Time,) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 360.4 Td (V1-V28, Amount\), 492 frauds \(0.173%\).) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 342.4 Td (- Stratified 60% / 20% / 20% split before any balancing: 170,883) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 328.6 Td (train / 56,962 val / 56,962 test \(split_indices.npz\).) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 310.6 Td (- Training undersampling only: 295 frauds + 295 legitimate rows ->) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 296.8 Td (590 balanced training rows \(1:1\).) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 278.7 Td (- Validation & test keep real 0.173% fraud prevalence; F1-optimal) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 265.0 Td (threshold selected strictly on validation.) Tj ET
+BT /F2 11.0 Tf 0.145 0.388 0.922 rg 57.6 246.9 Td (- Classical reference: Logistic Regression on the exact same 4) Tj ET
+BT /F2 11.0 Tf 0.145 0.388 0.922 rg 57.6 233.2 Td (angles \(0.704 Seed 42; 0.70 +/- 0.01 over 5 seeds\).) Tj ET
+1.000 1.000 1.000 rg 489.6 43.2 430.6 392.4 re f
+0.8 w 0.796 0.835 0.882 RG 489.6 43.2 430.6 392.4 re S
+BT /F2 15.0 Tf 0.059 0.090 0.165 rg 507.6 404.0 Td (Two Feature Encoding Tracks Implemented) Tj ET
+BT /F2 12.0 Tf 0.051 0.580 0.533 rg 507.6 373.2 Td (Track A \(Primary\): AngleEncoder \(PCA -> [0, pi]\)) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 354.9 Td (- StandardScaler fitted on balanced train for Time and Amount; PCA) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 341.1 Td (-> 4 components; MinMaxScaler -> [0, pi] clipped.) Tj ET
+BT /F2 12.0 Tf 0.486 0.227 0.929 rg 507.6 322.1 Td (Track B \(Modular Exploration\): Two-Phase MLP Encoder) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 303.7 Td (- AngleMLP \(30 -> 8 -> 4 angles in [0, pi]\) trained classically with) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 290.0 Td (BCE + prototype separation + spread decorrelation loss.) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 271.9 Td (- Zero extra quantum circuit executions in Phase 1; frozen angles) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 258.2 Td (fed to VQC in Phase 2 \(src/two_phase_vqc.py\).) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 8032 >>
+stream
+0.973 0.980 0.988 rg 0.0 0.0 960.0 540.0 re f
+0.059 0.090 0.165 rg 0.0 464.4 960.0 75.6 re f
+0.051 0.580 0.533 rg 0.0 460.1 960.0 4.3 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 39.6 503.2 Td (2. Why the Task 1 Baseline Fails Under Noise & Budget) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 39.6 481.5 Td (Diagnosing gate depth, dead parameters, and Bloch contraction) Tj ET
+BT /F2 11.0 Tf 0.796 0.835 0.882 rg 889.2 503.8 Td (3/10) Tj ET
+1.000 1.000 1.000 rg 39.6 334.8 208.8 104.4 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 334.8 208.8 104.4 re S
+0.918 0.345 0.047 rg 39.6 334.8 5.8 104.4 re f
+BT /F2 22.0 Tf 0.918 0.345 0.047 rg 52.6 404.2 Td (93 Gates) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 52.6 380.2 Td (126 depolarizing noise locations) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 52.6 367.7 Td (after decomposition) Tj ET
+1.000 1.000 1.000 rg 262.8 334.8 208.8 104.4 re f
+0.8 w 0.796 0.835 0.882 RG 262.8 334.8 208.8 104.4 re S
+0.851 0.467 0.024 rg 262.8 334.8 5.8 104.4 re f
+BT /F2 22.0 Tf 0.851 0.467 0.024 rg 275.8 404.2 Td (12 / 32 Dead) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 275.8 380.2 Td (Parameters outside qubit-0 light) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 275.8 367.7 Td (cone \(+1 commuting RZ\)) Tj ET
+1.000 1.000 1.000 rg 486.0 334.8 208.8 104.4 re f
+0.8 w 0.796 0.835 0.882 RG 486.0 334.8 208.8 104.4 re S
+0.863 0.149 0.149 rg 486.0 334.8 5.8 104.4 re f
+BT /F2 22.0 Tf 0.863 0.149 0.149 rg 499.0 404.2 Td (F1 -> 0.000) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 499.0 380.2 Td (Fixed clean threshold misses ALL) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 499.0 367.7 Td (frauds at p = 0.05) Tj ET
+1.000 1.000 1.000 rg 709.2 334.8 211.0 104.4 re f
+0.8 w 0.796 0.835 0.882 RG 709.2 334.8 211.0 104.4 re S
+0.278 0.333 0.412 rg 709.2 334.8 5.8 104.4 re f
+BT /F2 22.0 Tf 0.278 0.333 0.412 rg 722.2 404.2 Td (2.92M Execs) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 722.2 380.2 Td (2.99B shots at 1,024/exec \(~83h @) Tj ET
+BT /F1 10.0 Tf 0.278 0.333 0.412 rg 722.2 367.7 Td (10k shots/s\)) Tj ET
+0.059 0.090 0.165 rg 39.6 281.5 111.6 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 39.6 281.5 111.6 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 45.4 289.3 Td (Noise p) Tj ET
+0.059 0.090 0.165 rg 151.2 281.5 104.4 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 151.2 281.5 104.4 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 157.0 289.3 Td (Baseline AUPRC) Tj ET
+0.059 0.090 0.165 rg 255.6 281.5 75.6 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 255.6 281.5 75.6 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 261.4 289.3 Td (AUROC) Tj ET
+0.059 0.090 0.165 rg 331.2 281.5 97.2 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 331.2 281.5 97.2 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 337.0 289.3 Td (Spearman rho) Tj ET
+0.059 0.090 0.165 rg 428.4 281.5 111.6 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 428.4 281.5 111.6 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 434.2 289.3 Td (Recal. F1) Tj ET
+0.059 0.090 0.165 rg 540.0 281.5 126.0 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 540.0 281.5 126.0 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 545.8 289.3 Td (Fixed-Thr F1) Tj ET
+0.059 0.090 0.165 rg 666.0 281.5 254.2 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 666.0 281.5 254.2 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 671.8 289.3 Td (Operational Impact) Tj ET
+1.000 1.000 1.000 rg 39.6 257.0 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 257.0 111.6 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 45.4 264.8 Td (0.000 \(Clean\)) Tj ET
+1.000 1.000 1.000 rg 151.2 257.0 104.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 151.2 257.0 104.4 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 157.0 264.8 Td (0.659) Tj ET
+1.000 1.000 1.000 rg 255.6 257.0 75.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 255.6 257.0 75.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 261.4 264.8 Td (0.960) Tj ET
+1.000 1.000 1.000 rg 331.2 257.0 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 331.2 257.0 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 337.0 264.8 Td (1.000) Tj ET
+1.000 1.000 1.000 rg 428.4 257.0 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 428.4 257.0 111.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 434.2 264.8 Td (0.677) Tj ET
+1.000 1.000 1.000 rg 540.0 257.0 126.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 540.0 257.0 126.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 545.8 264.8 Td (0.677) Tj ET
+1.000 1.000 1.000 rg 666.0 257.0 254.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 666.0 257.0 254.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 671.8 264.8 Td (Below LR reference \(0.704\)) Tj ET
+0.945 0.961 0.976 rg 39.6 232.6 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 232.6 111.6 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 45.4 240.3 Td (0.001) Tj ET
+0.945 0.961 0.976 rg 151.2 232.6 104.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 151.2 232.6 104.4 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 157.0 240.3 Td (0.658) Tj ET
+0.945 0.961 0.976 rg 255.6 232.6 75.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 255.6 232.6 75.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 261.4 240.3 Td (0.960) Tj ET
+0.945 0.961 0.976 rg 331.2 232.6 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 331.2 232.6 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 337.0 240.3 Td (1.000) Tj ET
+0.945 0.961 0.976 rg 428.4 232.6 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 428.4 232.6 111.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 434.2 240.3 Td (0.670) Tj ET
+0.945 0.961 0.976 rg 540.0 232.6 126.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 540.0 232.6 126.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 545.8 240.3 Td (0.667) Tj ET
+0.945 0.961 0.976 rg 666.0 232.6 254.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 666.0 232.6 254.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 671.8 240.3 Td (Ranking intact, minor score shift) Tj ET
+1.000 1.000 1.000 rg 39.6 208.1 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 208.1 111.6 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 45.4 215.9 Td (0.010) Tj ET
+1.000 1.000 1.000 rg 151.2 208.1 104.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 151.2 208.1 104.4 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 157.0 215.9 Td (0.617) Tj ET
+1.000 1.000 1.000 rg 255.6 208.1 75.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 255.6 208.1 75.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 261.4 215.9 Td (0.960) Tj ET
+1.000 1.000 1.000 rg 331.2 208.1 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 331.2 208.1 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 337.0 215.9 Td (0.991) Tj ET
+1.000 1.000 1.000 rg 428.4 208.1 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 428.4 208.1 111.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 434.2 215.9 Td (0.698) Tj ET
+1.000 1.000 1.000 rg 540.0 208.1 126.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 540.0 208.1 126.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 545.8 215.9 Td (0.379) Tj ET
+1.000 1.000 1.000 rg 666.0 208.1 254.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 666.0 208.1 254.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 671.8 215.9 Td (Recall drops 65% -> 25.5% uncalibrated) Tj ET
+0.945 0.961 0.976 rg 39.6 183.6 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 183.6 111.6 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 45.4 191.4 Td (0.050) Tj ET
+0.945 0.961 0.976 rg 151.2 183.6 104.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 151.2 183.6 104.4 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 157.0 191.4 Td (0.510) Tj ET
+0.945 0.961 0.976 rg 255.6 183.6 75.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 255.6 183.6 75.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 261.4 191.4 Td (0.964) Tj ET
+0.945 0.961 0.976 rg 331.2 183.6 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 331.2 183.6 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 337.0 191.4 Td (0.653) Tj ET
+0.945 0.961 0.976 rg 428.4 183.6 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 428.4 183.6 111.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 434.2 191.4 Td (0.620) Tj ET
+0.945 0.961 0.976 rg 540.0 183.6 126.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 540.0 183.6 126.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 545.8 191.4 Td (0.000) Tj ET
+0.945 0.961 0.976 rg 666.0 183.6 254.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 666.0 183.6 254.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 671.8 191.4 Td (Bloch contraction collapses threshold \(0 TP\)) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 7152 >>
+stream
+0.973 0.980 0.988 rg 0.0 0.0 960.0 540.0 re f
+0.059 0.090 0.165 rg 0.0 464.4 960.0 75.6 re f
+0.051 0.580 0.533 rg 0.0 460.1 960.0 4.3 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 39.6 503.2 Td (3. Circuit Redesign: Light-Cone Data Re-uploading VQC) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 39.6 481.5 Td (Eliminating dead parameters and cutting noise channels by 84-92%) Tj ET
+BT /F2 11.0 Tf 0.796 0.835 0.882 rg 889.2 503.8 Td (4/10) Tj ET
+1.000 1.000 1.000 rg 39.6 39.6 446.4 399.6 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 39.6 446.4 399.6 re S
+BT /F2 15.0 Tf 0.059 0.090 0.165 rg 57.6 408.4 Td (Architecture per Re-uploading Layer) Tj ET
+BT /F2 11.0 Tf 0.145 0.388 0.922 rg 57.6 379.2 Td (for layer in range\(REUPLOAD_LAYERS\):) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 57.6 361.7 Td (RY\(w[layer,i,0]*x[i] + w[layer,i,1], i\) for i=0..3) Tj ET
+BT /F2 10.5 Tf 0.051 0.580 0.533 rg 57.6 344.2 Td (CNOT\(3->2\); CNOT\(1->0\); CNOT\(2->0\); return <Z0>) Tj ET
+BT /F2 12.0 Tf 0.059 0.090 0.165 rg 57.6 325.3 Td (Why this topology works under depolarizing noise:) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 57.6 307.5 Td (- Binary light-cone tree routes all 4 qubits into measured qubit 0 in CNOT) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 57.6 294.3 Td (depth 2.) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 57.6 276.9 Td (- Zero dead parameters: 100% of weights affect <Z0> \(8 in 1L, 16 in 2L\).) Tj ET
+BT /F2 10.5 Tf 0.486 0.227 0.929 rg 57.6 259.4 Td (- Exact 1L identity: <Z0> = prod_{i=0..3} cos\(w[i,0]*x_i + w[i,1]\).) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 57.6 242.0 Td (- Because post-RY gates in 1L are Clifford \(CNOT\), exact depolarizing noise) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 57.6 228.9 Td (multiplies <Z0> by a constant contraction factor, preserving exact ranking) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 57.6 215.8 Td (\(Spearman rho = 1.0\)!) Tj ET
+0.059 0.090 0.165 rg 504.0 414.7 135.4 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 504.0 414.7 135.4 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 509.8 422.5 Td (Circuit Metric) Tj ET
+0.059 0.090 0.165 rg 639.4 414.7 90.0 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 639.4 414.7 90.0 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 645.1 422.5 Td (Baseline) Tj ET
+0.059 0.090 0.165 rg 729.4 414.7 97.2 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 729.4 414.7 97.2 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 735.1 422.5 Td (2L Light-Cone) Tj ET
+0.059 0.090 0.165 rg 826.6 414.7 93.6 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 826.6 414.7 93.6 24.5 re S
+BT /F2 9.5 Tf 1.000 1.000 1.000 rg 832.3 422.5 Td (1L Light-Cone) Tj ET
+1.000 1.000 1.000 rg 504.0 390.2 135.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 504.0 390.2 135.4 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 509.8 398.0 Td (Qubits) Tj ET
+1.000 1.000 1.000 rg 639.4 390.2 90.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 639.4 390.2 90.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 645.1 398.0 Td (4) Tj ET
+1.000 1.000 1.000 rg 729.4 390.2 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 729.4 390.2 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 735.1 398.0 Td (4) Tj ET
+1.000 1.000 1.000 rg 826.6 390.2 93.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 826.6 390.2 93.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 832.3 398.0 Td (4) Tj ET
+0.945 0.961 0.976 rg 504.0 365.8 135.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 504.0 365.8 135.4 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 509.8 373.5 Td (Native Gates) Tj ET
+0.945 0.961 0.976 rg 639.4 365.8 90.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 639.4 365.8 90.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 645.1 373.5 Td (93) Tj ET
+0.945 0.961 0.976 rg 729.4 365.8 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 729.4 365.8 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 735.1 373.5 Td (14 \(-84.9%\)) Tj ET
+0.945 0.961 0.976 rg 826.6 365.8 93.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 826.6 365.8 93.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 832.3 373.5 Td (7 \(-92.5%\)) Tj ET
+1.000 1.000 1.000 rg 504.0 341.3 135.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 504.0 341.3 135.4 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 509.8 349.1 Td (Noise Locations) Tj ET
+1.000 1.000 1.000 rg 639.4 341.3 90.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 639.4 341.3 90.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 645.1 349.1 Td (126) Tj ET
+1.000 1.000 1.000 rg 729.4 341.3 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 729.4 341.3 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 735.1 349.1 Td (20 \(-84.1%\)) Tj ET
+1.000 1.000 1.000 rg 826.6 341.3 93.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 826.6 341.3 93.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 832.3 349.1 Td (10 \(-92.1%\)) Tj ET
+0.945 0.961 0.976 rg 504.0 316.8 135.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 504.0 316.8 135.4 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 509.8 324.6 Td (Trainable Params) Tj ET
+0.945 0.961 0.976 rg 639.4 316.8 90.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 639.4 316.8 90.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 645.1 324.6 Td (32) Tj ET
+0.945 0.961 0.976 rg 729.4 316.8 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 729.4 316.8 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 735.1 324.6 Td (16) Tj ET
+0.945 0.961 0.976 rg 826.6 316.8 93.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 826.6 316.8 93.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 832.3 324.6 Td (8) Tj ET
+1.000 1.000 1.000 rg 504.0 292.3 135.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 504.0 292.3 135.4 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 509.8 300.1 Td (Dead Params) Tj ET
+1.000 1.000 1.000 rg 639.4 292.3 90.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 639.4 292.3 90.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 645.1 300.1 Td (12 \(+1 RZ\)) Tj ET
+1.000 1.000 1.000 rg 729.4 292.3 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 729.4 292.3 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 735.1 300.1 Td (0) Tj ET
+1.000 1.000 1.000 rg 826.6 292.3 93.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 826.6 292.3 93.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 832.3 300.1 Td (0) Tj ET
+0.945 0.961 0.976 rg 504.0 267.8 135.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 504.0 267.8 135.4 24.5 re S
+BT /F1 9.5 Tf 0.059 0.090 0.165 rg 509.8 275.6 Td (Execs / Sample) Tj ET
+0.945 0.961 0.976 rg 639.4 267.8 90.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 639.4 267.8 90.0 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 645.1 275.6 Td (65 \(41 Trk\)) Tj ET
+0.945 0.961 0.976 rg 729.4 267.8 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 729.4 267.8 97.2 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 735.1 275.6 Td (33 max) Tj ET
+0.945 0.961 0.976 rg 826.6 267.8 93.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 826.6 267.8 93.6 24.5 re S
+BT /F1 9.5 Tf 0.118 0.161 0.231 rg 832.3 275.6 Td (17 max) Tj ET
+0.941 0.992 0.957 rg 504.0 39.6 416.2 158.4 re f
+0.8 w 0.086 0.639 0.290 RG 504.0 39.6 416.2 158.4 re S
+BT /F2 13.0 Tf 0.086 0.639 0.290 rg 518.4 170.6 Td (Key Architectural Insight) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 518.4 144.3 Td (Replacing 33 CNOTs in the ZZ+SU2 baseline with 3 tree CNOTs \(1L\) or 6) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 518.4 131.2 Td (CNOTs \(2L\) cuts noise exposure by >12x while keeping full 4-feature) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 518.4 118.0 Td (interaction at qubit 0.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 3554 >>
+stream
+0.973 0.980 0.988 rg 0.0 0.0 960.0 540.0 re f
+0.059 0.090 0.165 rg 0.0 464.4 960.0 75.6 re f
+0.051 0.580 0.533 rg 0.0 460.1 960.0 4.3 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 39.6 503.2 Td (4. Algorithmic Improvements: Readout, Init & GA Warm-Start) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 39.6 481.5 Td (Addressing Bloch contraction and non-convex VQC optimization) Tj ET
+BT /F2 11.0 Tf 0.796 0.835 0.882 rg 889.2 503.8 Td (5/10) Tj ET
+1.000 1.000 1.000 rg 39.6 46.8 280.8 388.8 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 46.8 280.8 388.8 re S
+0.051 0.580 0.533 rg 39.6 428.4 280.8 7.2 re f
+BT /F2 13.5 Tf 0.059 0.090 0.165 rg 54.0 401.2 Td (A. Rescaled Sigmoid Readout) Tj ET
+BT /F2 10.5 Tf 0.051 0.580 0.533 rg 54.0 365.3 Td (Formula: p\(fraud\) = sigmoid\(-alpha * <Z0>\),) Tj ET
+BT /F2 10.5 Tf 0.051 0.580 0.533 rg 54.0 352.2 Td (alpha = 3.0) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 54.0 334.8 Td (- Standard readout \(1 - <Z0>\)/2 shrinks) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 54.0 321.6 Td (tightly around 0.5 under depolarizing noise.) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 54.0 304.2 Td (- Sigmoid scaling stretches the active) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 54.0 291.1 Td (decision margin while keeping smooth gradients) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 54.0 278.0 Td (and monotonicity.) Tj ET
+BT /F1 10.5 Tf 0.392 0.455 0.545 rg 54.0 260.5 Td (- Note: does not recover lost quantum) Tj ET
+BT /F1 10.5 Tf 0.392 0.455 0.545 rg 54.0 247.4 Td (information, so validation threshold) Tj ET
+BT /F1 10.5 Tf 0.392 0.455 0.545 rg 54.0 234.3 Td (calibration remains essential.) Tj ET
+1.000 1.000 1.000 rg 340.6 46.8 280.8 388.8 re f
+0.8 w 0.796 0.835 0.882 RG 340.6 46.8 280.8 388.8 re S
+0.145 0.388 0.922 rg 340.6 428.4 280.8 7.2 re f
+BT /F2 13.5 Tf 0.059 0.090 0.165 rg 355.0 401.2 Td (B. Grant-Style Initialization) Tj ET
+BT /F2 10.5 Tf 0.145 0.388 0.922 rg 355.0 365.3 Td (Formula: w ~ 0.15 * N\(0, 1\); w[:,:,0] += 0.5) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 355.0 347.9 Td (- Avoids random uniform [0, 2pi] wrapping) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 355.0 334.8 Td (across cosine periods.) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 355.0 317.3 Td (- Starts multiplicative data-reuploading) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 355.0 304.2 Td (slopes in a moderate sensitivity regime \(~0.5\)) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 355.0 291.1 Td (with strong initial gradients.) Tj ET
+1.000 1.000 1.000 rg 641.5 46.8 280.8 388.8 re f
+0.8 w 0.796 0.835 0.882 RG 641.5 46.8 280.8 388.8 re S
+0.486 0.227 0.929 rg 641.5 428.4 280.8 7.2 re f
+BT /F2 13.5 Tf 0.059 0.090 0.165 rg 655.9 401.2 Td (C. Genetic Pre-Initialization + Adam) Tj ET
+BT /F2 10.5 Tf 0.486 0.227 0.929 rg 655.9 365.3 Td (Tested configs: 6x3 \(2 elite\), 16x6 \(4 elite\),) Tj ET
+BT /F2 10.5 Tf 0.486 0.227 0.929 rg 655.9 352.2 Td (16x10 \(3 elite\)) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 655.9 334.8 Td (- Fitness combines train AUPRC,) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 655.9 321.6 Td (validation-subset AUPRC \(weight 0.5\), and -0.1) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 655.9 308.5 Td (* BCE.) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 655.9 291.1 Td (- Uniform crossover between elites + Gaussian) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 655.9 278.0 Td (mutation \(std = 0.25\), preserving best elite.) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 655.9 260.5 Td (- Best GA individual warm-starts 30-epoch Adam) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 655.9 247.4 Td (fine-tuning \(lr = 0.05, batch = 32\).) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 8738 >>
+stream
+0.973 0.980 0.988 rg 0.0 0.0 960.0 540.0 re f
+0.059 0.090 0.165 rg 0.0 464.4 960.0 75.6 re f
+0.051 0.580 0.533 rg 0.0 460.1 960.0 4.3 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 39.6 503.2 Td (5. Evaluation Results Under Noise \(Mean +/- Std, 5 Seeds\)) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 39.6 481.5 Td (Full test set \(56,962 tx\) compared against Task 1 Baseline & Logistic Regression) Tj ET
+BT /F2 11.0 Tf 0.796 0.835 0.882 rg 889.2 503.8 Td (6/10) Tj ET
+0.059 0.090 0.165 rg 39.6 411.1 198.0 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 39.6 411.1 198.0 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 45.4 419.9 Td (Model / Protocol) Tj ET
+0.059 0.090 0.165 rg 237.6 411.1 126.0 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 237.6 411.1 126.0 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 243.4 419.9 Td (p = 0.000 AUPRC) Tj ET
+0.059 0.090 0.165 rg 363.6 411.1 111.6 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 363.6 411.1 111.6 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 369.4 419.9 Td (p = 0.010 AUPRC) Tj ET
+0.059 0.090 0.165 rg 475.2 411.1 111.6 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 475.2 411.1 111.6 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 481.0 419.9 Td (p = 0.050 AUPRC) Tj ET
+0.059 0.090 0.165 rg 586.8 411.1 111.6 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 586.8 411.1 111.6 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 592.6 419.9 Td (p = 0.100 AUPRC) Tj ET
+0.059 0.090 0.165 rg 698.4 411.1 139.0 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 698.4 411.1 139.0 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 704.2 419.9 Td (p = 0.050 F1 \(Recal / Fixed\)) Tj ET
+0.059 0.090 0.165 rg 837.4 411.1 82.8 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 837.4 411.1 82.8 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 843.1 419.9 Td (p = 0.050 rho) Tj ET
+1.000 1.000 1.000 rg 39.6 386.6 198.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 386.6 198.0 24.5 re S
+BT /F1 8.5 Tf 0.059 0.090 0.165 rg 45.4 395.4 Td (Logistic Regression \(4 angles, ref\)) Tj ET
+1.000 1.000 1.000 rg 237.6 386.6 126.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 237.6 386.6 126.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 243.4 395.4 Td (0.704 \(0.70+/-0.01\)) Tj ET
+1.000 1.000 1.000 rg 363.6 386.6 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 363.6 386.6 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 369.4 395.4 Td (0.704 \(classical\)) Tj ET
+1.000 1.000 1.000 rg 475.2 386.6 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 475.2 386.6 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 481.0 395.4 Td (0.704 \(classical\)) Tj ET
+1.000 1.000 1.000 rg 586.8 386.6 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 586.8 386.6 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 592.6 395.4 Td (0.704 \(classical\)) Tj ET
+1.000 1.000 1.000 rg 698.4 386.6 139.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 698.4 386.6 139.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 704.2 395.4 Td (0.784 / 0.784) Tj ET
+1.000 1.000 1.000 rg 837.4 386.6 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 837.4 386.6 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 843.1 395.4 Td (1.000) Tj ET
+0.945 0.961 0.976 rg 39.6 362.2 198.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 362.2 198.0 24.5 re S
+BT /F1 8.5 Tf 0.059 0.090 0.165 rg 45.4 370.9 Td (Task 1 Baseline VQC \(Seed 42 DM\)) Tj ET
+0.945 0.961 0.976 rg 237.6 362.2 126.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 237.6 362.2 126.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 243.4 370.9 Td (0.659 \(5s: 0.58+/-0.05\)) Tj ET
+0.945 0.961 0.976 rg 363.6 362.2 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 363.6 362.2 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 369.4 370.9 Td (0.617) Tj ET
+0.945 0.961 0.976 rg 475.2 362.2 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 475.2 362.2 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 481.0 370.9 Td (0.510) Tj ET
+0.945 0.961 0.976 rg 586.8 362.2 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 586.8 362.2 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 592.6 370.9 Td (N/A) Tj ET
+0.945 0.961 0.976 rg 698.4 362.2 139.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 698.4 362.2 139.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 704.2 370.9 Td (0.620 / 0.000) Tj ET
+0.945 0.961 0.976 rg 837.4 362.2 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 837.4 362.2 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 843.1 370.9 Td (0.653) Tj ET
+1.000 1.000 1.000 rg 39.6 337.7 198.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 337.7 198.0 24.5 re S
+BT /F2 8.5 Tf 0.059 0.090 0.165 rg 45.4 346.5 Td (1-Layer Light-Cone \(Exact DM, 5s\)) Tj ET
+1.000 1.000 1.000 rg 237.6 337.7 126.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 237.6 337.7 126.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 243.4 346.5 Td (0.653 +/- 0.052) Tj ET
+1.000 1.000 1.000 rg 363.6 337.7 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 363.6 337.7 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 369.4 346.5 Td (0.653 +/- 0.052) Tj ET
+1.000 1.000 1.000 rg 475.2 337.7 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 475.2 337.7 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 481.0 346.5 Td (0.653 +/- 0.052) Tj ET
+1.000 1.000 1.000 rg 586.8 337.7 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 586.8 337.7 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 592.6 346.5 Td (0.653 +/- 0.052) Tj ET
+1.000 1.000 1.000 rg 698.4 337.7 139.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 698.4 337.7 139.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 704.2 346.5 Td (0.746 / 0.700) Tj ET
+1.000 1.000 1.000 rg 837.4 337.7 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 837.4 337.7 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 843.1 346.5 Td (1.000) Tj ET
+0.937 0.965 1.000 rg 39.6 313.2 198.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 313.2 198.0 24.5 re S
+BT /F2 8.5 Tf 0.059 0.090 0.165 rg 45.4 322.0 Td (2-Layer Light-Cone \(1024s, 5s\)) Tj ET
+0.937 0.965 1.000 rg 237.6 313.2 126.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 237.6 313.2 126.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 243.4 322.0 Td (0.682 +/- 0.090) Tj ET
+0.937 0.965 1.000 rg 363.6 313.2 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 363.6 313.2 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 369.4 322.0 Td (0.671 +/- 0.086) Tj ET
+0.937 0.965 1.000 rg 475.2 313.2 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 475.2 313.2 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 481.0 322.0 Td (0.624 +/- 0.068) Tj ET
+0.937 0.965 1.000 rg 586.8 313.2 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 586.8 313.2 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 592.6 322.0 Td (0.291 +/- 0.093) Tj ET
+0.937 0.965 1.000 rg 698.4 313.2 139.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 698.4 313.2 139.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 704.2 322.0 Td (0.712 / 0.698) Tj ET
+0.937 0.965 1.000 rg 837.4 313.2 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 837.4 313.2 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 843.1 322.0 Td (0.232) Tj ET
+1.000 1.000 1.000 rg 39.6 288.7 198.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 288.7 198.0 24.5 re S
+BT /F2 8.5 Tf 0.059 0.090 0.165 rg 45.4 297.5 Td (1-Layer Light-Cone \(1024s, 5s\)) Tj ET
+1.000 1.000 1.000 rg 237.6 288.7 126.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 237.6 288.7 126.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 243.4 297.5 Td (0.667 +/- 0.060) Tj ET
+1.000 1.000 1.000 rg 363.6 288.7 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 363.6 288.7 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 369.4 297.5 Td (0.647 +/- 0.056) Tj ET
+1.000 1.000 1.000 rg 475.2 288.7 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 475.2 288.7 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 481.0 297.5 Td (0.630 +/- 0.054) Tj ET
+1.000 1.000 1.000 rg 586.8 288.7 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 586.8 288.7 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 592.6 297.5 Td (0.569 +/- 0.033) Tj ET
+1.000 1.000 1.000 rg 698.4 288.7 139.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 698.4 288.7 139.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 704.2 297.5 Td (0.687 / 0.676) Tj ET
+1.000 1.000 1.000 rg 837.4 288.7 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 837.4 288.7 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 843.1 297.5 Td (0.244) Tj ET
+1.000 1.000 1.000 rg 39.6 39.6 880.6 144.0 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 39.6 880.6 144.0 re S
+BT /F2 13.5 Tf 0.059 0.090 0.165 rg 57.6 155.7 Td (Key Findings from the Multi-Seed Protocol:) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 57.6 129.9 Td (1. At headline p = 0.05, Light-Cone reaches 0.653 \(exact DM\) / 0.624-0.630 \(1024 shots\) vs 0.510 Baseline \(+11 to +14 AUPRC pts\).) Tj ET
+BT /F1 10.5 Tf 0.118 0.161 0.231 rg 57.6 112.5 Td (2. Operational threshold stability: fixed-threshold F1 at p = 0.05 collapses to 0.000 on Baseline, vs 0.676-0.700 on Light-Cone.) Tj ET
+BT /F2 10.5 Tf 0.051 0.580 0.533 rg 57.6 95.0 Td (3. Depth vs. Noise crossover: 2-Layer leads at p <= 0.01 \(0.682 / 0.671\); 1-Layer wins at p >= 0.05 \(0.630\) and p = 0.10 \(0.569 vs 0.291\).) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 2700 >>
+stream
+0.973 0.980 0.988 rg 0.0 0.0 960.0 540.0 re f
+0.059 0.090 0.165 rg 0.0 464.4 960.0 75.6 re f
+0.051 0.580 0.533 rg 0.0 460.1 960.0 4.3 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 39.6 503.2 Td (6. Deep Dive: Exact Density Matrices vs. Finite Shot Noise) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 39.6 481.5 Td (Understanding why Spearman rho stays 1.000 analytically yet drops at 1,024 shots) Tj ET
+BT /F2 11.0 Tf 0.796 0.835 0.882 rg 889.2 503.8 Td (7/10) Tj ET
+1.000 1.000 1.000 rg 39.6 46.8 428.4 388.8 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 46.8 428.4 388.8 re S
+BT /F2 14.5 Tf 0.051 0.580 0.533 rg 57.6 404.5 Td (Exact Density Matrix \(official2.txt\)) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 370.6 Td (- Score mean drifts monotonically toward 0.500: 0.371 \(p=0\) -> 0.382) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 356.8 Td (\(p=0.01\) -> 0.419 \(p=0.05\) -> 0.452 \(p=0.10\).) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 338.8 Td (- Score std shrinks 0.0265 -> 0.0176 \(p=0.05\) -> 0.0109 \(p=0.10\).) Tj ET
+BT /F2 11.0 Tf 0.051 0.580 0.533 rg 57.6 320.7 Td (- Contraction is uniform in 1-Layer Light-Cone: Spearman rho = 1.000) Tj ET
+BT /F2 11.0 Tf 0.051 0.580 0.533 rg 57.6 307.0 Td (and AUPRC stays 0.653 +/- 0.052.) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 288.9 Td (- Fixed clean threshold degrades smoothly \(F1 0.746 -> 0.700 at) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 275.1 Td (p=0.05\), showing Bloch drift is the dominant effect.) Tj ET
+1.000 1.000 1.000 rg 489.6 46.8 430.6 388.8 re f
+0.8 w 0.796 0.835 0.882 RG 489.6 46.8 430.6 388.8 re S
+BT /F2 14.5 Tf 0.145 0.388 0.922 rg 507.6 404.5 Td (Finite-Shot Reality: 1,024 Shots \(official4/5.txt\)) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 370.6 Td (- Sampling noise sigma_Z ~ 1/sqrt\(1024\) = 0.031 introduces score) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 356.8 Td (jitter sigma ~ 0.023 on every transaction.) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 338.8 Td (- Because legitimate scores cluster tightly \(std ~ 0.022\), shot) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 325.0 Td (jitter permutes low-risk ordering -> Spearman rho falls to 0.33-0.45) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 311.3 Td (\(p=0.01\) and 0.23-0.24 \(p=0.05\).) Tj ET
+BT /F2 11.0 Tf 0.145 0.388 0.922 rg 507.6 293.2 Td (- High-risk frauds remain well above the bulk: AUPRC holds at 0.624) Tj ET
+BT /F2 11.0 Tf 0.145 0.388 0.922 rg 507.6 279.5 Td (\(2L\) and 0.630 \(1L\) at p=0.05.) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 261.4 Td (- At p=0.10, 1L \(10 noise locs\) preserves 0.569 AUPRC vs 0.291 for) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 247.6 Td (2L \(20 noise locs\).) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 12076 >>
+stream
+0.973 0.980 0.988 rg 0.0 0.0 960.0 540.0 re f
+0.059 0.090 0.165 rg 0.0 464.4 960.0 75.6 re f
+0.051 0.580 0.533 rg 0.0 460.1 960.0 4.3 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 39.6 503.2 Td (7. Hardware Cost Ledger \(Executions & Shots @ 1,024/exec\)) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 39.6 481.5 Td (Full accounting across training, validation, GA pre-init, and final test) Tj ET
+BT /F2 11.0 Tf 0.796 0.835 0.882 rg 889.2 503.8 Td (8/10) Tj ET
+0.059 0.090 0.165 rg 39.6 414.7 236.2 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 39.6 414.7 236.2 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 45.4 423.5 Td (Configuration) Tj ET
+0.059 0.090 0.165 rg 275.8 414.7 68.4 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 275.8 414.7 68.4 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 281.5 423.5 Td (Params) Tj ET
+0.059 0.090 0.165 rg 344.2 414.7 72.0 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 344.2 414.7 72.0 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 349.9 423.5 Td (Noise Locs) Tj ET
+0.059 0.090 0.165 rg 416.2 414.7 97.2 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 416.2 414.7 97.2 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 421.9 423.5 Td (Train Execs) Tj ET
+0.059 0.090 0.165 rg 513.4 414.7 97.2 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 513.4 414.7 97.2 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 519.1 423.5 Td (Val Execs) Tj ET
+0.059 0.090 0.165 rg 610.6 414.7 82.8 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 610.6 414.7 82.8 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 616.3 423.5 Td (GA Execs) Tj ET
+0.059 0.090 0.165 rg 693.4 414.7 111.6 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 693.4 414.7 111.6 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 699.1 423.5 Td (Total Execs) Tj ET
+0.059 0.090 0.165 rg 805.0 414.7 115.2 24.5 re f
+0.8 w 0.059 0.090 0.165 RG 805.0 414.7 115.2 24.5 re S
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 810.7 423.5 Td (Savings) Tj ET
+1.000 1.000 1.000 rg 39.6 390.2 236.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 390.2 236.2 24.5 re S
+BT /F1 8.5 Tf 0.059 0.090 0.165 rg 45.4 399.0 Td (Task 1 Baseline \(Formula 65/ex, Full Val\)) Tj ET
+1.000 1.000 1.000 rg 275.8 390.2 68.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 275.8 390.2 68.4 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 281.5 399.0 Td (32) Tj ET
+1.000 1.000 1.000 rg 344.2 390.2 72.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 344.2 390.2 72.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 349.9 399.0 Td (126) Tj ET
+1.000 1.000 1.000 rg 416.2 390.2 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 416.2 390.2 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 421.9 399.0 Td (1,150,500) Tj ET
+1.000 1.000 1.000 rg 513.4 390.2 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 513.4 390.2 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 519.1 399.0 Td (1,708,860) Tj ET
+1.000 1.000 1.000 rg 610.6 390.2 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 610.6 390.2 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 616.3 399.0 Td (0) Tj ET
+1.000 1.000 1.000 rg 693.4 390.2 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 693.4 390.2 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 699.1 399.0 Td (2,916,322) Tj ET
+1.000 1.000 1.000 rg 805.0 390.2 115.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 805.0 390.2 115.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 810.7 399.0 Td (0.0% \(ref\)) Tj ET
+0.945 0.961 0.976 rg 39.6 365.8 236.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 365.8 236.2 24.5 re S
+BT /F1 8.5 Tf 0.059 0.090 0.165 rg 45.4 374.5 Td (Task 1 Baseline \(Tracker 41/ex, Full Val\)) Tj ET
+0.945 0.961 0.976 rg 275.8 365.8 68.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 275.8 365.8 68.4 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 281.5 374.5 Td (32 \(20 act\)) Tj ET
+0.945 0.961 0.976 rg 344.2 365.8 72.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 344.2 365.8 72.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 349.9 374.5 Td (126) Tj ET
+0.945 0.961 0.976 rg 416.2 365.8 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 416.2 365.8 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 421.9 374.5 Td (725,700) Tj ET
+0.945 0.961 0.976 rg 513.4 365.8 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 513.4 365.8 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 519.1 374.5 Td (1,708,860) Tj ET
+0.945 0.961 0.976 rg 610.6 365.8 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 610.6 365.8 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 616.3 374.5 Td (0) Tj ET
+0.945 0.961 0.976 rg 693.4 365.8 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 693.4 365.8 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 699.1 374.5 Td (2,491,522) Tj ET
+0.945 0.961 0.976 rg 805.0 365.8 115.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 805.0 365.8 115.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 810.7 374.5 Td (-14.6%) Tj ET
+1.000 1.000 1.000 rg 39.6 341.3 236.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 341.3 236.2 24.5 re S
+BT /F2 8.5 Tf 0.059 0.090 0.165 rg 45.4 350.1 Td (2-Layer Light-Cone \(Param-Shift, 20% Val\)) Tj ET
+1.000 1.000 1.000 rg 275.8 341.3 68.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 275.8 341.3 68.4 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 281.5 350.1 Td (16) Tj ET
+1.000 1.000 1.000 rg 344.2 341.3 72.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 344.2 341.3 72.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 349.9 350.1 Td (20) Tj ET
+1.000 1.000 1.000 rg 416.2 341.3 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 416.2 341.3 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 421.9 350.1 Td (584,100) Tj ET
+1.000 1.000 1.000 rg 513.4 341.3 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 513.4 341.3 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 519.1 350.1 Td (398,722) Tj ET
+1.000 1.000 1.000 rg 610.6 341.3 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 610.6 341.3 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 616.3 350.1 Td (0) Tj ET
+1.000 1.000 1.000 rg 693.4 341.3 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 693.4 341.3 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 699.1 350.1 Td (1,039,784) Tj ET
+1.000 1.000 1.000 rg 805.0 341.3 115.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 805.0 341.3 115.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 810.7 350.1 Td (-64.4%) Tj ET
+0.937 0.965 1.000 rg 39.6 316.8 236.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 316.8 236.2 24.5 re S
+BT /F2 8.5 Tf 0.059 0.090 0.165 rg 45.4 325.6 Td (1-Layer Light-Cone \(Param-Shift, 20% Val\)) Tj ET
+0.937 0.965 1.000 rg 275.8 316.8 68.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 275.8 316.8 68.4 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 281.5 325.6 Td (8) Tj ET
+0.937 0.965 1.000 rg 344.2 316.8 72.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 344.2 316.8 72.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 349.9 325.6 Td (10) Tj ET
+0.937 0.965 1.000 rg 416.2 316.8 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 416.2 316.8 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 421.9 325.6 Td (300,900) Tj ET
+0.937 0.965 1.000 rg 513.4 316.8 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 513.4 316.8 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 519.1 325.6 Td (398,722) Tj ET
+0.937 0.965 1.000 rg 610.6 316.8 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 610.6 316.8 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 616.3 325.6 Td (0) Tj ET
+0.937 0.965 1.000 rg 693.4 316.8 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 693.4 316.8 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 699.1 325.6 Td (756,584) Tj ET
+0.937 0.965 1.000 rg 805.0 316.8 115.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 805.0 316.8 115.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 810.7 325.6 Td (-74.1%) Tj ET
+1.000 1.000 1.000 rg 39.6 292.3 236.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 292.3 236.2 24.5 re S
+BT /F2 8.5 Tf 0.059 0.090 0.165 rg 45.4 301.1 Td (1-Layer Light-Cone + GA 6x3 \(20% Val\)) Tj ET
+1.000 1.000 1.000 rg 275.8 292.3 68.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 275.8 292.3 68.4 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 281.5 301.1 Td (8) Tj ET
+1.000 1.000 1.000 rg 344.2 292.3 72.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 344.2 292.3 72.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 349.9 301.1 Td (10) Tj ET
+1.000 1.000 1.000 rg 416.2 292.3 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 416.2 292.3 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 421.9 301.1 Td (300,900) Tj ET
+1.000 1.000 1.000 rg 513.4 292.3 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 513.4 292.3 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 519.1 301.1 Td (398,722) Tj ET
+1.000 1.000 1.000 rg 610.6 292.3 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 610.6 292.3 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 616.3 301.1 Td (100,620) Tj ET
+1.000 1.000 1.000 rg 693.4 292.3 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 693.4 292.3 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 699.1 301.1 Td (857,204) Tj ET
+1.000 1.000 1.000 rg 805.0 292.3 115.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 805.0 292.3 115.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 810.7 301.1 Td (-70.6%) Tj ET
+0.937 0.965 1.000 rg 39.6 267.8 236.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 267.8 236.2 24.5 re S
+BT /F2 8.5 Tf 0.059 0.090 0.165 rg 45.4 276.6 Td (1-Layer Light-Cone + GA 16x6 \(Full Val\)) Tj ET
+0.937 0.965 1.000 rg 275.8 267.8 68.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 275.8 267.8 68.4 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 281.5 276.6 Td (8) Tj ET
+0.937 0.965 1.000 rg 344.2 267.8 72.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 344.2 267.8 72.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 349.9 276.6 Td (10) Tj ET
+0.937 0.965 1.000 rg 416.2 267.8 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 416.2 267.8 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 421.9 276.6 Td (300,900) Tj ET
+0.937 0.965 1.000 rg 513.4 267.8 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 513.4 267.8 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 519.1 276.6 Td (1,708,860) Tj ET
+0.937 0.965 1.000 rg 610.6 267.8 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 610.6 267.8 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 616.3 276.6 Td (536,640) Tj ET
+0.937 0.965 1.000 rg 693.4 267.8 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 693.4 267.8 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 699.1 276.6 Td (2,603,362) Tj ET
+0.937 0.965 1.000 rg 805.0 267.8 115.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 805.0 267.8 115.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 810.7 276.6 Td (-10.7%) Tj ET
+1.000 1.000 1.000 rg 39.6 243.4 236.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 243.4 236.2 24.5 re S
+BT /F2 8.5 Tf 0.059 0.090 0.165 rg 45.4 252.1 Td (2-Layer Light-Cone + SPSA \(20% Val\)) Tj ET
+1.000 1.000 1.000 rg 275.8 243.4 68.4 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 275.8 243.4 68.4 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 281.5 252.1 Td (16) Tj ET
+1.000 1.000 1.000 rg 344.2 243.4 72.0 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 344.2 243.4 72.0 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 349.9 252.1 Td (20) Tj ET
+1.000 1.000 1.000 rg 416.2 243.4 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 416.2 243.4 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 421.9 252.1 Td (35,400) Tj ET
+1.000 1.000 1.000 rg 513.4 243.4 97.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 513.4 243.4 97.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 519.1 252.1 Td (398,722) Tj ET
+1.000 1.000 1.000 rg 610.6 243.4 82.8 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 610.6 243.4 82.8 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 616.3 252.1 Td (0) Tj ET
+1.000 1.000 1.000 rg 693.4 243.4 111.6 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 693.4 243.4 111.6 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 699.1 252.1 Td (491,084) Tj ET
+1.000 1.000 1.000 rg 805.0 243.4 115.2 24.5 re f
+0.8 w 0.796 0.835 0.882 RG 805.0 243.4 115.2 24.5 re S
+BT /F1 8.5 Tf 0.118 0.161 0.231 rg 810.7 252.1 Td (-83.2%) Tj ET
+1.000 0.984 0.922 rg 39.6 39.6 880.6 118.8 re f
+0.8 w 0.851 0.467 0.024 RG 39.6 39.6 880.6 118.8 re S
+BT /F2 12.5 Tf 0.851 0.467 0.024 rg 57.6 132.9 Td (Honest Accounting Note \(Validation & GA Shot-Equivalents\):) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 108.8 Td (1\) Full validation every epoch \(1.71M execs\) dominates training; stratified 20% validation saves 76.7%. 2\) GA & Adam ran analytically on default.qubit; figures) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 96.3 Td (report exact hardware shot-equivalents. 3\) Large GA \(16x10 + full val = 2.96M\) outweighs parameter savings, motivating compact GA \(6x3\) + subsampled validation.) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 2982 >>
+stream
+0.973 0.980 0.988 rg 0.0 0.0 960.0 540.0 re f
+0.059 0.090 0.165 rg 0.0 464.4 960.0 75.6 re f
+0.051 0.580 0.533 rg 0.0 460.1 960.0 4.3 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 39.6 503.2 Td (8. What Did Not Work \(Honest Negative Results\)) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 39.6 481.5 Td (Documented dead-ends and pitfalls from our experimental logs) Tj ET
+BT /F2 11.0 Tf 0.796 0.835 0.882 rg 889.2 503.8 Td (9/10) Tj ET
+1.000 1.000 1.000 rg 39.6 349.2 880.6 90.0 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 349.2 880.6 90.0 re S
+0.863 0.149 0.149 rg 39.6 349.2 7.2 90.0 re f
+BT /F2 12.0 Tf 0.863 0.149 0.149 rg 57.6 417.1 Td (1. Noise-Aware Training & Higher Undersampling Ratios \(multi_seed_history.txt & Notebook Cell 116\)) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 396.1 Td (Training inside depolarizing noise degraded Baseline test AUPRC at p=0.05 from 0.510 -> 0.453. On the 5k exploratory subset, combining multi-level training noise) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 383.6 Td (with 4:1 undersampling, fraud weight 2.0, and lr=0.005 caused sluggish convergence \(AUPRC 0.109-0.140\).) Tj ET
+1.000 1.000 1.000 rg 39.6 247.0 880.6 90.0 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 247.0 880.6 90.0 re S
+0.918 0.345 0.047 rg 39.6 247.0 7.2 90.0 re f
+BT /F2 12.0 Tf 0.918 0.345 0.047 rg 57.6 314.9 Td (2. GA Pre-Initialization on the 32-Parameter Baseline VQC \(phase2_ga_baseline_exploration.ipynb\)) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 293.8 Td (Running an 8-pop x 5-gen GA directly on the 32-parameter ZZ+SU2 circuit reached only 0.272 clean test AUPRC \(vs 0.423 LR on the same split\), because 12 parameters) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 281.3 Td (were dead and 32D search was too sparse for small populations.) Tj ET
+1.000 1.000 1.000 rg 39.6 144.7 880.6 90.0 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 144.7 880.6 90.0 re S
+0.851 0.467 0.024 rg 39.6 144.7 7.2 90.0 re f
+BT /F2 12.0 Tf 0.851 0.467 0.024 rg 57.6 212.6 Td (3. Objective Mismatch Between GA Fitness and Adam Fine-Tuning \(official4.txt & official5.txt\)) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 191.6 Td (When GA fitness included validation AUPRC \(50% weight\) while Adam minimized balanced-train BCE, Adam peaked in epochs 1-4 and then steadily declined in validation) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 179.1 Td (AUPRC through epoch 30 \(e.g., Seed 3 in 2L dropped 0.640 -> 0.343\).) Tj ET
+1.000 1.000 1.000 rg 39.6 42.5 880.6 90.0 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 42.5 880.6 90.0 re S
+0.278 0.333 0.412 rg 39.6 42.5 7.2 90.0 re f
+BT /F2 12.0 Tf 0.278 0.333 0.412 rg 57.6 110.4 Td (4. Seed-Loop Splitting & Large-Validation GA Cost) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 89.4 Td (Standalone scripts re-split train/val/test per seed instead of locking split_indices.npz, and evaluating GA on 7,000 samples/candidate inflates) Tj ET
+BT /F1 10.0 Tf 0.118 0.161 0.231 rg 57.6 76.9 Td (hardware-equivalent cost unless strictly bounded.) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 2863 >>
+stream
+0.973 0.980 0.988 rg 0.0 0.0 960.0 540.0 re f
+0.059 0.090 0.165 rg 0.0 464.4 960.0 75.6 re f
+0.051 0.580 0.533 rg 0.0 460.1 960.0 4.3 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 39.6 503.2 Td (9. Conclusions & What We Would Try Next) Tj ET
+BT /F1 11.0 Tf 0.580 0.639 0.722 rg 39.6 481.5 Td (Closing the gap to classical baselines while cutting quantum hardware cost) Tj ET
+BT /F2 11.0 Tf 0.796 0.835 0.882 rg 889.2 503.8 Td (10/10) Tj ET
+1.000 1.000 1.000 rg 39.6 46.8 428.4 388.8 re f
+0.8 w 0.796 0.835 0.882 RG 39.6 46.8 428.4 388.8 re S
+BT /F2 15.0 Tf 0.051 0.580 0.533 rg 57.6 404.0 Td (Summary of Task 2 Achievements) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 372.0 Td (- Circuit compactness is the #1 lever under gate noise: cutting) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 358.3 Td (noise locations 126 -> 10 \(1L\) / 20 \(2L\) lifted p=0.05 AUPRC from) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 344.5 Td (0.510 -> 0.624-0.653.) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 326.5 Td (- Approached classical reference: 2L Light-Cone reached 0.682 +/-) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 312.7 Td (0.090 clean AUPRC vs 0.70 +/- 0.01 Logistic Regression.) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 294.6 Td (- Preserved operational threshold: fixed-threshold F1 at p=0.05) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 57.6 280.9 Td (improved from 0.000 \(Baseline\) -> 0.676-0.700.) Tj ET
+BT /F2 11.0 Tf 0.051 0.580 0.533 rg 57.6 262.8 Td (- Cut hardware budget by 64-74% \(83% with SPSA\) via zero dead) Tj ET
+BT /F2 11.0 Tf 0.051 0.580 0.533 rg 57.6 249.1 Td (parameters + stratified 20% validation.) Tj ET
+1.000 1.000 1.000 rg 489.6 46.8 430.6 388.8 re f
+0.8 w 0.796 0.835 0.882 RG 489.6 46.8 430.6 388.8 re S
+BT /F2 15.0 Tf 0.145 0.388 0.922 rg 507.6 404.0 Td (Next Engineering & Research Steps) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 372.0 Td (1. Combine Two-Phase MLP Angles + Light-Cone VQC: replace) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 358.3 Td (34%-variance PCA with prototype-separated learned angles on the) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 344.5 Td (10-channel Light-Cone circuit.) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 326.5 Td (2. Lock split_indices.npz uniformly across all standalone scripts) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 312.7 Td (and track live execution counts via qml.Tracker.) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 294.6 Td (3. Align GA & Adam objectives: use train-only mini-batch loss in GA) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 280.9 Td (+ early stopping \(best epochs were 1-6\).) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 262.8 Td (4. Adaptive shot allocation & ZNE: concentrate shots near the F1) Tj ET
+BT /F1 11.0 Tf 0.118 0.161 0.231 rg 507.6 249.1 Td (threshold; benchmark ZNE on the 2-Layer circuit.) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+xref
+0 25
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000178 00000 n 
+0000000248 00000 n 
+0000000323 00000 n 
+0000002510 00000 n 
+0000002646 00000 n 
+0000005602 00000 n 
+0000005738 00000 n 
+0000013822 00000 n 
+0000013959 00000 n 
+0000021164 00000 n 
+0000021302 00000 n 
+0000024909 00000 n 
+0000025047 00000 n 
+0000033838 00000 n 
+0000033976 00000 n 
+0000036729 00000 n 
+0000036867 00000 n 
+0000048997 00000 n 
+0000049135 00000 n 
+0000052170 00000 n 
+0000052308 00000 n 
+0000055224 00000 n 
+trailer
+<< /Size 25 /Root 1 0 R >>
+startxref
+55362
+%%EOF

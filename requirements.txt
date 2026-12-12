@@ -1,0 +1,13 @@
+# Core scientific & ML stack (tested on Python 3.13 + CUDA 12.6)
+numpy>=1.26,<3.0
+pandas>=2.2,<4.0
+scipy>=1.13,<2.0
+scikit-learn>=1.5,<2.0
+matplotlib>=3.9,<4.0
+
+# Quantum & deep learning frameworks (required by Task 2 constraints)
+pennylane>=0.45,<0.46
+torch>=2.12
+
+# Testing & development
+pytest>=8.0

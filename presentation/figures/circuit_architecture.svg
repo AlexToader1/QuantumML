@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" font-family="Segoe UI, Arial, sans-serif">
+<rect width="860" height="310" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="24" y="32" font-size="18" font-weight="700" fill="#0F172A">Light-Cone Data Re-uploading VQC Architecture (1-Layer Unit Block)</text>
+<text x="24" y="50" font-size="12" fill="#64748B">7 native gates | 10 noise locations (-92.1% vs Baseline 126) | 8 trainable params | 0 dead parameters</text>
+<text x="34" y="100" font-size="13" font-weight="700" fill="#0F172A">q0 |0&gt;</text>
+<line x1="88" y1="95" x2="540" y2="95" stroke="#475569" stroke-width="1.8"/>
+<rect x="115" y="77" width="170" height="36" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="200" y="100" font-size="12" font-weight="600" text-anchor="middle" fill="#0F172A">RY(w[0,0]*x0 + w[0,1])</text>
+<text x="34" y="150" font-size="13" font-weight="700" fill="#0F172A">q1 |0&gt;</text>
+<line x1="88" y1="145" x2="540" y2="145" stroke="#475569" stroke-width="1.8"/>
+<rect x="115" y="127" width="170" height="36" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="200" y="150" font-size="12" font-weight="600" text-anchor="middle" fill="#0F172A">RY(w[1,0]*x1 + w[1,1])</text>
+<text x="34" y="200" font-size="13" font-weight="700" fill="#0F172A">q2 |0&gt;</text>
+<line x1="88" y1="195" x2="540" y2="195" stroke="#475569" stroke-width="1.8"/>
+<rect x="115" y="177" width="170" height="36" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="200" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="#0F172A">RY(w[2,0]*x2 + w[2,1])</text>
+<text x="34" y="250" font-size="13" font-weight="700" fill="#0F172A">q3 |0&gt;</text>
+<line x1="88" y1="245" x2="540" y2="245" stroke="#475569" stroke-width="1.8"/>
+<rect x="115" y="227" width="170" height="36" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<text x="200" y="250" font-size="12" font-weight="600" text-anchor="middle" fill="#0F172A">RY(w[3,0]*x3 + w[3,1])</text>
+<line x1="345" y1="245" x2="345" y2="195" stroke="#0D9488" stroke-width="2.2"/>
+<circle cx="345" cy="245" r="6" fill="#0D9488"/>
+<circle cx="345" cy="195" r="11" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.2"/>
+<line x1="338" y1="195" x2="352" y2="195" stroke="#0D9488" stroke-width="2"/>
+<line x1="345" y1="188" x2="345" y2="202" stroke="#0D9488" stroke-width="2"/>
+<line x1="345" y1="145" x2="345" y2="95" stroke="#0D9488" stroke-width="2.2"/>
+<circle cx="345" cy="145" r="6" fill="#0D9488"/>
+<circle cx="345" cy="95" r="11" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.2"/>
+<line x1="338" y1="95" x2="352" y2="95" stroke="#0D9488" stroke-width="2"/>
+<line x1="345" y1="88" x2="345" y2="102" stroke="#0D9488" stroke-width="2"/>
+<line x1="425" y1="195" x2="425" y2="95" stroke="#7C3AED" stroke-width="2.2"/>
+<circle cx="425" cy="195" r="6" fill="#7C3AED"/>
+<circle cx="425" cy="95" r="11" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.2"/>
+<line x1="418" y1="95" x2="432" y2="95" stroke="#7C3AED" stroke-width="2"/>
+<line x1="425" y1="88" x2="425" y2="102" stroke="#7C3AED" stroke-width="2"/>
+<rect x="475" y="77" width="78" height="36" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+<text x="514" y="100" font-size="12" font-weight="700" text-anchor="middle" fill="#0F172A">&lt;Z0&gt;</text>
+<line x1="553" y1="95" x2="590" y2="95" stroke="#D97706" stroke-width="2" stroke-dasharray="4,3"/>
+<rect x="590" y="72" width="245" height="90" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.8"/>
+<text x="712" y="96" font-size="12.5" font-weight="700" text-anchor="middle" fill="#0F172A">Rescaled Readout</text>
+<text x="712" y="118" font-size="13" font-weight="700" text-anchor="middle" fill="#16A34A">p(fraud) = sigmoid(-3 * &lt;Z0&gt;)</text>
+<text x="712" y="140" font-size="10.5" text-anchor="middle" fill="#475569">Compensates Bloch contraction</text>
+<text x="712" y="154" font-size="10.5" text-anchor="middle" fill="#475569">1-Layer exact: &lt;Z0&gt; = prod cos(theta_i)</text>
+<rect x="590" y="178" width="245" height="88" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="606" y="200" font-size="11.5" font-weight="700" fill="#0F172A">Noise-Location Breakdown (1L / 2L):</text>
+<text x="606" y="218" font-size="11" fill="#1E293B">- 4 single-qubit RY -&gt; 4 channels</text>
+<text x="606" y="234" font-size="11" fill="#1E293B">- 3 two-qubit CNOT -&gt; 6 channels</text>
+<text x="606" y="252" font-size="11" font-weight="700" fill="#0D9488">Total: 10 (1L) / 20 (2L) vs 126 Base</text>
+</svg>

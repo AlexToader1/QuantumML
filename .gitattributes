@@ -1,0 +1,11 @@
+*.pdf binary
+*.pptx binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.svg text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf

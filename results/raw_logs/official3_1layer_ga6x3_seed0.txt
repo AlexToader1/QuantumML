@@ -1,0 +1,98 @@
+PennyLane 0.45.1 | PyTorch 2.14.1+cu126 | Device: cuda
+
+One-level light-cone circuit experiment
+REUPLOAD_LAYERS: 1
+Seeds: [0, 1, 2, 3, 4]
+Noise levels: [0.005, 0.01, 0.05, 0.1, 0.5]
+One-level light-cone noise locations: 10
+
+================================================================================
+SEED 0
+================================================================================
+
+--- GA initialization (one-level light-cone VQC) ---
+GA generation  1 | fitness: 0.771951 | train AUPRC: 0.906803 | validation AUPRC: 0.781136 | BCE: 0.720194
+GA generation  2 | fitness: 0.779960 | train AUPRC: 0.910625 | validation AUPRC: 0.792751 | BCE: 0.717281
+GA generation  3 | fitness: 0.782399 | train AUPRC: 0.887956 | validation AUPRC: 0.818265 | BCE: 0.707115
+GA initialization completed; Adam fine-tuning will start next.
+
+--- Adam fine-tuning (30 epochs maximum) ---
+epoch  1   train loss 0.6764   validation AUPRC 0.7037
+epoch  2   train loss 0.6666   validation AUPRC 0.6896
+epoch  3   train loss 0.6497   validation AUPRC 0.7301
+epoch  4   train loss 0.5178   validation AUPRC 0.6170
+epoch  5   train loss 0.4629   validation AUPRC 0.6814
+epoch  6   train loss 0.4429   validation AUPRC 0.6532
+epoch  7   train loss 0.4306   validation AUPRC 0.6712
+epoch  8   train loss 0.4211   validation AUPRC 0.6373
+epoch  9   train loss 0.4121   validation AUPRC 0.6390
+epoch 10   train loss 0.4058   validation AUPRC 0.6503
+epoch 11   train loss 0.4123   validation AUPRC 0.6584
+epoch 12   train loss 0.4229   validation AUPRC 0.7051
+epoch 13   train loss 0.4152   validation AUPRC 0.6812
+epoch 14   train loss 0.4158   validation AUPRC 0.6826
+epoch 15   train loss 0.3999   validation AUPRC 0.6765
+epoch 16   train loss 0.4051   validation AUPRC 0.6335
+epoch 17   train loss 0.4080   validation AUPRC 0.6766
+epoch 18   train loss 0.4002   validation AUPRC 0.6979
+epoch 19   train loss 0.4069   validation AUPRC 0.6930
+epoch 20   train loss 0.3945   validation AUPRC 0.6742
+epoch 21   train loss 0.3971   validation AUPRC 0.6721
+epoch 22   train loss 0.4029   validation AUPRC 0.6786
+epoch 23   train loss 0.4164   validation AUPRC 0.6760
+epoch 24   train loss 0.4006   validation AUPRC 0.6766
+epoch 25   train loss 0.4041   validation AUPRC 0.6570
+epoch 26   train loss 0.3947   validation AUPRC 0.6731
+epoch 27   train loss 0.4006   validation AUPRC 0.6762
+epoch 28   train loss 0.3973   validation AUPRC 0.6774
+epoch 29   train loss 0.4040   validation AUPRC 0.6765
+epoch 30   train loss 0.4002   validation AUPRC 0.6924
+
+Complete training history:
+ epoch  train loss  validation AUPRC
+     1    0.676420          0.703718
+     2    0.666573          0.689639
+     3    0.649664          0.730127
+     4    0.517832          0.617042
+     5    0.462923          0.681414
+     6    0.442923          0.653186
+     7    0.430616          0.671206
+     8    0.421118          0.637254
+     9    0.412055          0.638974
+    10    0.405767          0.650347
+    11    0.412273          0.658422
+    12    0.422927          0.705077
+    13    0.415173          0.681199
+    14    0.415817          0.682568
+    15    0.399929          0.676507
+    16    0.405135          0.633509
+    17    0.407955          0.676638
+    18    0.400208          0.697851
+    19    0.406940          0.692969
+    20    0.394482          0.674234
+    21    0.397147          0.672063
+    22    0.402936          0.678608
+    23    0.416434          0.676034
+    24    0.400646          0.676557
+    25    0.404068          0.656976
+    26    0.394745          0.673147
+    27    0.400619          0.676246
+    28    0.397307          0.677429
+    29    0.403950          0.676508
+    30    0.400244          0.692402
+Best Epoch: 3 | Train Loss: 0.6497 | Val AUPRC: 0.7301
+
+Clean test metrics:
+AUPRC            0.601906
+AUROC            0.893467
+F1               0.751445
+MCC              0.757821
+Precision        0.866667
+Recall           0.663265
+threshold        0.536493
+TP              65.000000
+FP              10.000000
+FN              33.000000
+TN           56854.000000
+
+Noise evaluation:
