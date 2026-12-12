@@ -5,7 +5,6 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](#setup--quickstart)
 [![PennyLane 0.45](https://img.shields.io/badge/PennyLane-0.45.1-0d9488.svg)](#setup--quickstart)
 [![PyTorch 2.12+](https://img.shields.io/badge/PyTorch-2.14.1%2Bcu126-ea580c.svg)](#setup--quickstart)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ---
 
@@ -124,7 +123,6 @@ Documented directly in our logs and CSVs (`results/experiment_runs_per_seed.csv`
 ```text
 quantum-fraud-detection-task2/
 ├── README.md                                   # Project documentation & results
-├── LICENSE                                     # MIT License
 ├── requirements.txt                            # Pinned Python dependencies
 ├── pyproject.toml                              # Package & pytest configuration
 ├── .gitignore                                  # Excludes raw 144 MB CSV; keeps results CSVs

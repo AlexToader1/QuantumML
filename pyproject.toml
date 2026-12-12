@@ -8,7 +8,6 @@ version = "1.0.0"
 description = "Fraud on a Quantum Budget (Task 2): Noise-resilient Light-Cone Data Re-uploading VQC with GA pre-initialization and Two-Phase learned encoding."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
 dependencies = [
     "numpy>=1.26",
     "pandas>=2.2",
